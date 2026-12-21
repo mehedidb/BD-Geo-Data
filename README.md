@@ -2,7 +2,7 @@
 
 Automated Bangladesh administrative geography dataset (Division → District → Upazila/Thana → Union/Paurashava/City → Mouza → Village) with field-verified **ward numbers**, **mouza mappings**, and **GPS coordinates**.
 
-> Last synced: **21 Dec 2026, 17:23 (Asia/Dhaka)** · Branch: `main`
+> Last synced: **21 Dec 2026, 17:42 (Asia/Dhaka)** · Branch: `main`
 
 ## Coverage Summary
 
