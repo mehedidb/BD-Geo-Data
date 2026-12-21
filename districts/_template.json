@@ -1,0 +1,78 @@
+{
+  "$comment": "প্রতিটি জেলার পূর্ণাঙ্গ ডাটা /data/bd-geo/districts/{districtCode}.json নামে সংরক্ষিত হবে (যেমন: 27.json = দিনাজপুর, 26.json = ঢাকা)।",
+  "schemaVersion": "1.0.0",
+  "source": "BBS (Bangladesh Bureau of Statistics)",
+  "divisionCode": "30",
+  "divisionNameBn": "ঢাকা",
+  "districtCode": "26",
+  "districtNameBn": "ঢাকা",
+  "districtNameEn": "Dhaka",
+  "upazilas": [
+    {
+      "code": "72",
+      "geoCode": "302672",
+      "nameBn": "সাভার",
+      "nameEn": "Savar",
+      "unions": [
+        {
+          "code": "15",
+          "geoCode": "30267215",
+          "type": "union",
+          "nameBn": "আশুলিয়া",
+          "nameEn": "Ashulia",
+          "wards": ["১নং ওয়ার্ড", "২নং ওয়ার্ড", "৩নং ওয়ার্ড", "৪নং ওয়ার্ড", "৫নং ওয়ার্ড", "৬নং ওয়ার্ড", "৭নং ওয়ার্ড", "৮নং ওয়ার্ড", "৯নং ওয়ার্ড"],
+          "mouzas": [
+            {
+              "code": "041",
+              "geoCode": "30267215041",
+              "jlNo": "41",
+              "nameBn": "আশুলিয়া",
+              "nameEn": "Ashulia",
+              "ward": "১নং ওয়ার্ড",
+              "villages": [
+                {
+                  "code": "01",
+                  "geoCode": "3026721504101",
+                  "nameBn": "আশুলিয়া বাজার",
+                  "nameEn": "Ashulia Bazar",
+                  "ward": "১নং ওয়ার্ড",
+                  "communityType": "mixed",
+                  "households": 420,
+                  "lat": 23.8965,
+                  "lng": 90.3274
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "01",
+          "geoCode": "30267201",
+          "type": "pourashava",
+          "nameBn": "সাভার পৌরসভা",
+          "nameEn": "Savar Pourashava",
+          "wards": ["১নং ওয়ার্ড", "২নং ওয়ার্ড", "৩নং ওয়ার্ড", "৪নং ওয়ার্ড", "৫নং ওয়ার্ড", "৬নং ওয়ার্ড", "৭নং ওয়ার্ড", "৮নং ওয়ার্ড", "৯নং ওয়ার্ড"],
+          "mouzas": [
+            {
+              "code": "101",
+              "geoCode": "30267201101",
+              "nameBn": "ব্যাংক টাউন মহল্লা",
+              "nameEn": "Bank Town Mahalla",
+              "ward": "১নং ওয়ার্ড",
+              "villages": [
+                {
+                  "code": "01",
+                  "geoCode": "3026720110101",
+                  "nameBn": "ব্যাংক টাউন",
+                  "nameEn": "Bank Town",
+                  "ward": "১নং ওয়ার্ড",
+                  "communityType": "mixed"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

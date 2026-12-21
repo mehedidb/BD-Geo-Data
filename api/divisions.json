@@ -1,0 +1,58 @@
+[
+  {
+    "code": "10",
+    "nameBn": "বরিশাল",
+    "nameEn": "Barishal",
+    "lat": 22.701,
+    "lng": 90.3535
+  },
+  {
+    "code": "20",
+    "nameBn": "চট্টগ্রাম",
+    "nameEn": "Chattogram",
+    "lat": 22.3569,
+    "lng": 91.7832
+  },
+  {
+    "code": "30",
+    "nameBn": "ঢাকা",
+    "nameEn": "Dhaka",
+    "lat": 23.8103,
+    "lng": 90.4125
+  },
+  {
+    "code": "40",
+    "nameBn": "খুলনা",
+    "nameEn": "Khulna",
+    "lat": 22.8456,
+    "lng": 89.5403
+  },
+  {
+    "code": "45",
+    "nameBn": "ময়মনসিংহ",
+    "nameEn": "Mymensingh",
+    "lat": 24.7471,
+    "lng": 90.4203
+  },
+  {
+    "code": "50",
+    "nameBn": "রাজশাহী",
+    "nameEn": "Rajshahi",
+    "lat": 24.3745,
+    "lng": 88.6042
+  },
+  {
+    "code": "55",
+    "nameBn": "রংপুর",
+    "nameEn": "Rangpur",
+    "lat": 25.7439,
+    "lng": 89.2752
+  },
+  {
+    "code": "60",
+    "nameBn": "সিলেট",
+    "nameEn": "Sylhet",
+    "lat": 24.8949,
+    "lng": 91.8687
+  }
+]

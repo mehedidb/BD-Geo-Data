@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-21T11:23:18.212Z",
+  "timezone": "Asia/Dhaka",
+  "branch": "main",
+  "endpoints": {
+    "divisions": "api/divisions.json",
+    "districts": "api/districts.json",
+    "upazilas": "api/upazilas.json",
+    "unions": "api/unions.json",
+    "mouzasByDistrictPattern": "api/mouzas/{districtCode}.json",
+    "villagesByDistrictPattern": "api/villages/{districtCode}.json"
+  },
+  "totals": {
+    "divisions": 8,
+    "districts": 65,
+    "upazilas": 562,
+    "unions": 4977,
+    "mouzas": 63584,
+    "villages": 105524,
+    "villagesWithWard": 15103,
+    "villagesWithGps": 3
+  }
+}

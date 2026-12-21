@@ -1,0 +1,5414 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "BBS GeoCode Registry (2024 Official PDF)",
+  "divisionCode": "40",
+  "divisionNameBn": "খুলনা",
+  "districtCode": "57",
+  "districtNameBn": "মেহেরপুর",
+  "districtNameEn": "Meherpur",
+  "upazilas": [
+    {
+      "code": "47",
+      "geoCode": "405747",
+      "nameBn": "গাংনী",
+      "nameEn": "Gangni",
+      "unions": [
+        {
+          "code": "22",
+          "geoCode": "40574722",
+          "type": "pourashava",
+          "nameBn": "গাংনী পৌরসভা",
+          "nameEn": "Gangni Pourasabha",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "096",
+              "bbsNewCode": "076",
+              "geoCode": "40574722096",
+              "nameBn": "বাঁশবাড়িয়া (অংশ)",
+              "nameEn": "Banshbaria (Part)",
+              "villages": [
+                {
+                  "code": "020",
+                  "bbsNewCode": "020",
+                  "geoCode": "40574722096020",
+                  "nameBn": "বাঁশবাড়িয়া দক্ষিণপাড়া",
+                  "nameEn": "Banshbaria Dakkhinpara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "021",
+                  "bbsNewCode": "021",
+                  "geoCode": "40574722096021",
+                  "nameBn": "বাঁশবাড়িয়া পশ্চিমপাড়া",
+                  "nameEn": "Banshbaria Pashchimpara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "022",
+                  "bbsNewCode": "022",
+                  "geoCode": "40574722096022",
+                  "nameBn": "বাঁশবাড়িয়া পূর্বপাড়া",
+                  "nameEn": "Banshbaria Purbapara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "023",
+                  "bbsNewCode": "023",
+                  "geoCode": "40574722096023",
+                  "nameBn": "বাঁশবাড়িয়া উত্তরপাড়া",
+                  "nameEn": "Banshbaria Uttarpara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "104",
+                  "bbsNewCode": "104",
+                  "geoCode": "40574722096104",
+                  "nameBn": "ঝিনিরপুলপাড়া",
+                  "nameEn": "Jhinirpulpara",
+                  "ward": "১নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "47",
+              "ward": "১নং ওয়ার্ড"
+            },
+            {
+              "code": "002",
+              "bbsNewCode": "134",
+              "geoCode": "40574722002",
+              "nameBn": "চৌগাছা (অংশ)",
+              "nameEn": "Chougachha (Part)",
+              "villages": [
+                {
+                  "code": "070",
+                  "bbsNewCode": "070",
+                  "geoCode": "40574722002070",
+                  "nameBn": "গাংনী ডিগ্রী কলেজপাড়া",
+                  "nameEn": "Gangni Degree Collegepara",
+                  "ward": "২নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "46",
+              "ward": "২নং ওয়ার্ড"
+            },
+            {
+              "code": "990",
+              "bbsNewCode": "077",
+              "geoCode": "40574722990",
+              "nameBn": "বাঁশবাড়িয়া (অংশ)",
+              "nameEn": "Banshbaria (Part)",
+              "villages": [
+                {
+                  "code": "030",
+                  "bbsNewCode": "030",
+                  "geoCode": "40574722990030",
+                  "nameBn": "চৌগাছা সিনেমা হলপাড়া",
+                  "nameEn": "Chougachha Cinema Hallpara",
+                  "ward": "২নং ওয়ার্ড"
+                },
+                {
+                  "code": "191",
+                  "bbsNewCode": "191",
+                  "geoCode": "40574722990191",
+                  "nameBn": "শিশিরপাড়া",
+                  "nameEn": "Shishirpara",
+                  "ward": "২নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "47",
+              "ward": "২নং ওয়ার্ড"
+            },
+            {
+              "code": "002",
+              "bbsNewCode": "135",
+              "geoCode": "40574722002",
+              "nameBn": "চৌগাছা (অংশ)",
+              "nameEn": "Chougachha (Part)",
+              "villages": [
+                {
+                  "code": "030",
+                  "bbsNewCode": "030",
+                  "geoCode": "40574722002030",
+                  "nameBn": "চৌগাছা খ্রিষ্টানপাড়া",
+                  "nameEn": "Chouachha Christianpara",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "031",
+                  "bbsNewCode": "031",
+                  "geoCode": "40574722002031",
+                  "nameBn": "চৌগাছা পশ্চিমপাড়া",
+                  "nameEn": "Chouachha Pashchimpara",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "032",
+                  "bbsNewCode": "032",
+                  "geoCode": "40574722002032",
+                  "nameBn": "চৌগাছা ভিটাপাড়া",
+                  "nameEn": "Chougachha Bhitapara",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "033",
+                  "bbsNewCode": "033",
+                  "geoCode": "40574722002033",
+                  "nameBn": "চৌগাছা স্কুলপাড়া",
+                  "nameEn": "Chougachha Schoolpara",
+                  "ward": "৩নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "46",
+              "ward": "৩নং ওয়ার্ড"
+            },
+            {
+              "code": "002",
+              "bbsNewCode": "136",
+              "geoCode": "40574722002",
+              "nameBn": "চৌগাছা (অংশ)",
+              "nameEn": "Chougachha (Part)",
+              "villages": [
+                {
+                  "code": "030",
+                  "bbsNewCode": "030",
+                  "geoCode": "40574722002030",
+                  "nameBn": "চৌগাছা হাসপাতালপাড়া",
+                  "nameEn": "Chougachha Haspatalpara",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "031",
+                  "bbsNewCode": "031",
+                  "geoCode": "40574722002031",
+                  "nameBn": "চৌগাছা জামে মসজিদপাড়া",
+                  "nameEn": "Chougachha Jame Masjidpara",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "032",
+                  "bbsNewCode": "032",
+                  "geoCode": "40574722002032",
+                  "nameBn": "চৌগাছা পূর্বপাড়া",
+                  "nameEn": "Chougachha Purbapara",
+                  "ward": "৪নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "46",
+              "ward": "৪নং ওয়ার্ড"
+            },
+            {
+              "code": "002",
+              "bbsNewCode": "137",
+              "geoCode": "40574722002",
+              "nameBn": "চৌগাছা (অংশ)",
+              "nameEn": "Chougachha (Part)",
+              "villages": [
+                {
+                  "code": "030",
+                  "bbsNewCode": "030",
+                  "geoCode": "40574722002030",
+                  "nameBn": "চৌগাছা ভিটাপাড়া",
+                  "nameEn": "Chougachha Bhitapara",
+                  "ward": "৫নং ওয়ার্ড"
+                },
+                {
+                  "code": "071",
+                  "bbsNewCode": "071",
+                  "geoCode": "40574722002071",
+                  "nameBn": "গাংনী উত্তরপাড়া",
+                  "nameEn": "Gangni Uttarpara",
+                  "ward": "৫নং ওয়ার্ড"
+                },
+                {
+                  "code": "162",
+                  "bbsNewCode": "162",
+                  "geoCode": "40574722002162",
+                  "nameBn": "পশ্চিম মালসাদহ (অংশ)",
+                  "nameEn": "Pashchim Malsadaha (Part)",
+                  "ward": "৫নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "46",
+              "ward": "৫নং ওয়ার্ড"
+            },
+            {
+              "code": "061",
+              "bbsNewCode": "280",
+              "geoCode": "40574722061",
+              "nameBn": "গাংনী (অংশ)",
+              "nameEn": "Gangni (Part)",
+              "villages": [
+                {
+                  "code": "060",
+                  "bbsNewCode": "060",
+                  "geoCode": "40574722061060",
+                  "nameBn": "ফতাইপুর",
+                  "nameEn": "Fataipur",
+                  "ward": "৬নং ওয়ার্ড"
+                },
+                {
+                  "code": "072",
+                  "bbsNewCode": "072",
+                  "geoCode": "40574722061072",
+                  "nameBn": "গাংনী ঈদগাহ ও দোয়াপাড়া",
+                  "nameEn": "Gangni Eidgah & Doapara",
+                  "ward": "৬নং ওয়ার্ড"
+                },
+                {
+                  "code": "163",
+                  "bbsNewCode": "163",
+                  "geoCode": "40574722061163",
+                  "nameBn": "পশ্চিম মালসাদহ (অংশ) ও টেবিপাড়া",
+                  "nameEn": "Pashchim Malsadaha (Part) & Tebipara",
+                  "ward": "৬নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "61",
+              "ward": "৬নং ওয়ার্ড"
+            },
+            {
+              "code": "061",
+              "bbsNewCode": "280",
+              "geoCode": "40574722061",
+              "nameBn": "গাংনী (অংশ)",
+              "nameEn": "Gangni (Part)",
+              "villages": [
+                {
+                  "code": "071",
+                  "bbsNewCode": "071",
+                  "geoCode": "40574722061071",
+                  "nameBn": "গাংনী ভিটাপাড়া",
+                  "nameEn": "Gangni Bhitapara",
+                  "ward": "৭নং ওয়ার্ড"
+                },
+                {
+                  "code": "164",
+                  "bbsNewCode": "164",
+                  "geoCode": "40574722061164",
+                  "nameBn": "পূর্ব মালসাদহ",
+                  "nameEn": "Purba Malsadaha",
+                  "ward": "৭নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "61",
+              "ward": "৭নং ওয়ার্ড"
+            },
+            {
+              "code": "002",
+              "bbsNewCode": "138",
+              "geoCode": "40574722002",
+              "nameBn": "চৌগাছা (অংশ)",
+              "nameEn": "Chougachha (Part)",
+              "villages": [
+                {
+                  "code": "070",
+                  "bbsNewCode": "070",
+                  "geoCode": "40574722002070",
+                  "nameBn": "গাংনী উপজেলা চত্বর",
+                  "nameEn": "Gangni Upazila Chattar",
+                  "ward": "৮নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "46",
+              "ward": "৮নং ওয়ার্ড"
+            },
+            {
+              "code": "061",
+              "bbsNewCode": "281",
+              "geoCode": "40574722061",
+              "nameBn": "গাংনী (অংশ)",
+              "nameEn": "Gangni (Part)",
+              "villages": [
+                {
+                  "code": "070",
+                  "bbsNewCode": "070",
+                  "geoCode": "40574722061070",
+                  "nameBn": "গাংনী বাগানপাড়া",
+                  "nameEn": "Gangni Baganpara",
+                  "ward": "৮নং ওয়ার্ড"
+                },
+                {
+                  "code": "071",
+                  "bbsNewCode": "071",
+                  "geoCode": "40574722061071",
+                  "nameBn": "গাংনী বাজারপাড়া",
+                  "nameEn": "Gangni Bazarpara",
+                  "ward": "৮নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "61",
+              "ward": "৮নং ওয়ার্ড"
+            },
+            {
+              "code": "061",
+              "bbsNewCode": "282",
+              "geoCode": "40574722061",
+              "nameBn": "গাংনী (অংশ)",
+              "nameEn": "Gangni (Part)",
+              "villages": [
+                {
+                  "code": "070",
+                  "bbsNewCode": "070",
+                  "geoCode": "40574722061070",
+                  "nameBn": "গাংনী মাঠপাড়া",
+                  "nameEn": "Gangni Mathpara",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "071",
+                  "bbsNewCode": "071",
+                  "geoCode": "40574722061071",
+                  "nameBn": "গাংনী থানাপাড়া",
+                  "nameEn": "Gangni Thanapara",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "162",
+                  "bbsNewCode": "162",
+                  "geoCode": "40574722061162",
+                  "nameBn": "পূর্ব মালসাদহ অলিপাড়া",
+                  "nameEn": "Purba Malsadaha Alipara",
+                  "ward": "৯নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "61",
+              "ward": "৯নং ওয়ার্ড"
+            }
+          ]
+        },
+        {
+          "code": "10",
+          "bbsNewCode": "142",
+          "geoCode": "40574710",
+          "type": "union",
+          "nameBn": "বামন্দী",
+          "nameEn": "Bamandi",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "028",
+              "bbsNewCode": "035",
+              "geoCode": "40574710028",
+              "nameBn": "আলীনগর",
+              "nameEn": "Alinagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057471002801",
+                  "nameBn": "আলীনগর",
+                  "nameEn": "Alinagar"
+                }
+              ],
+              "jlNo": "40"
+            },
+            {
+              "code": "077",
+              "bbsNewCode": "074",
+              "geoCode": "40574710077",
+              "nameBn": "বালিয়াঘাটা",
+              "nameEn": "Baliaghata",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057471007701",
+                  "nameBn": "বালিয়াঘাটা",
+                  "nameEn": "Baliaghata"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "101",
+                  "geoCode": "4057471007702",
+                  "nameBn": "ঝোরাঘাট",
+                  "nameEn": "Jhoraghat"
+                }
+              ],
+              "jlNo": "17"
+            },
+            {
+              "code": "086",
+              "bbsNewCode": "075",
+              "geoCode": "40574710086",
+              "nameBn": "বামন্দী",
+              "nameEn": "Bamandi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057471008601",
+                  "nameBn": "বামন্দী",
+                  "nameEn": "Bamandi"
+                }
+              ],
+              "jlNo": "15"
+            },
+            {
+              "code": "251",
+              "bbsNewCode": "126",
+              "geoCode": "40574710251",
+              "nameBn": "চক মহব্বতপুর",
+              "nameEn": "Chak Mahabbatpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057471025101",
+                  "nameBn": "চক মহব্বতপুর",
+                  "nameEn": "Chak Mahabbatpur"
+                }
+              ],
+              "jlNo": "37"
+            },
+            {
+              "code": "367",
+              "bbsNewCode": "175",
+              "geoCode": "40574710367",
+              "nameBn": "দেবীপুর",
+              "nameEn": "Debipur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057471036701",
+                  "nameBn": "দেবীপুর",
+                  "nameEn": "Debipur"
+                }
+              ],
+              "jlNo": "14"
+            },
+            {
+              "code": "714",
+              "bbsNewCode": "510",
+              "geoCode": "40574710714",
+              "nameBn": "মহব্বতপুর",
+              "nameEn": "Mahabbatpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057471071401",
+                  "nameBn": "মহব্বতপুর",
+                  "nameEn": "Mahabbatpur"
+                }
+              ],
+              "jlNo": "38"
+            },
+            {
+              "code": "792",
+              "bbsNewCode": "518",
+              "geoCode": "40574710792",
+              "nameBn": "মুন্দা",
+              "nameEn": "Munda",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057471079202",
+                  "nameBn": "বাদিয়াপাড়া",
+                  "nameEn": "Badiapara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "131",
+                  "geoCode": "4057471079201",
+                  "nameBn": "মুন্দা",
+                  "nameEn": "Munda"
+                }
+              ],
+              "jlNo": "39"
+            },
+            {
+              "code": "801",
+              "bbsNewCode": "553",
+              "geoCode": "40574710801",
+              "nameBn": "নিশিপুর",
+              "nameEn": "Nishipur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "140",
+                  "geoCode": "4057471080101",
+                  "nameBn": "নিশিপুর",
+                  "nameEn": "Nishipur"
+                }
+              ],
+              "jlNo": "16"
+            },
+            {
+              "code": "869",
+              "bbsNewCode": "691",
+              "geoCode": "40574710869",
+              "nameBn": "রামনগর",
+              "nameEn": "Ramnagar",
+              "villages": [
+                {
+                  "code": "03",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057471086903",
+                  "nameBn": "অভয়নগর",
+                  "nameEn": "Abhaynagar"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "021",
+                  "geoCode": "4057471086902",
+                  "nameBn": "ভোলার দাড়",
+                  "nameEn": "Bholar Dar"
+                },
+                {
+                  "code": "04",
+                  "bbsNewCode": "022",
+                  "geoCode": "4057471086904",
+                  "nameBn": "ব্রজপুর রামনগর নতুনপাড়া",
+                  "nameEn": "Brajapur Ramnagar Natunpara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "183",
+                  "geoCode": "4057471086901",
+                  "nameBn": "রামনগর",
+                  "nameEn": "Ramnagar"
+                }
+              ],
+              "jlNo": "26"
+            },
+            {
+              "code": "985",
+              "bbsNewCode": "769",
+              "geoCode": "40574710985",
+              "nameBn": "তেরাইল",
+              "nameEn": "Terail",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057471098502",
+                  "nameBn": "দুর্লভপুর",
+                  "nameEn": "Durlabhpur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "201",
+                  "geoCode": "4057471098501",
+                  "nameBn": "তেরাইল",
+                  "nameEn": "Terail"
+                }
+              ],
+              "jlNo": "41"
+            }
+          ]
+        },
+        {
+          "code": "21",
+          "bbsNewCode": "209",
+          "geoCode": "40574721",
+          "type": "union",
+          "nameBn": "ধানখোলা",
+          "nameEn": "Dhankhola",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "009",
+              "bbsNewCode": "038",
+              "geoCode": "40574721009",
+              "nameBn": "আজান",
+              "nameEn": "Azan",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057472100901",
+                  "nameBn": "আজান",
+                  "nameEn": "Azan"
+                }
+              ],
+              "jlNo": "499"
+            },
+            {
+              "code": "048",
+              "bbsNewCode": "037",
+              "geoCode": "40574721048",
+              "nameBn": "আড়পাড়া",
+              "nameEn": "Arpara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057472104801",
+                  "nameBn": "আড়পাড়া",
+                  "nameEn": "Arpara"
+                }
+              ],
+              "jlNo": "97"
+            },
+            {
+              "code": "057",
+              "bbsNewCode": "072",
+              "geoCode": "40574721057",
+              "nameBn": "বাগুন্দা",
+              "nameEn": "Bagunda",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057472105701",
+                  "nameBn": "বাগুন্দা",
+                  "nameEn": "Bagunda"
+                }
+              ],
+              "jlNo": "500"
+            },
+            {
+              "code": "135",
+              "bbsNewCode": "081",
+              "geoCode": "40574721135",
+              "nameBn": "বেড় এলাঙ্গী",
+              "nameEn": "Ber Elangi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057472113501",
+                  "nameBn": "বেড় এলাঙ্গী",
+                  "nameEn": "Ber Elangi"
+                }
+              ],
+              "jlNo": "100"
+            },
+            {
+              "code": "173",
+              "bbsNewCode": "084",
+              "geoCode": "40574721173",
+              "nameBn": "ভাটপাড়া",
+              "nameEn": "Bhatpara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057472117301",
+                  "nameBn": "ভাটপাড়া",
+                  "nameEn": "Bhatpara"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057472117302",
+                  "nameBn": "খড়মপুর",
+                  "nameEn": "Kharampur"
+                }
+              ],
+              "jlNo": "566"
+            },
+            {
+              "code": "328",
+              "bbsNewCode": "133",
+              "geoCode": "40574721328",
+              "nameBn": "চিৎলা",
+              "nameEn": "Chitla",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057472132801",
+                  "nameBn": "চিৎলা",
+                  "nameEn": "Chitla"
+                }
+              ],
+              "jlNo": "522"
+            },
+            {
+              "code": "357",
+              "bbsNewCode": "174",
+              "geoCode": "40574721357",
+              "nameBn": "দক্ষিণ তেঁতুলবাড়িয়া",
+              "nameEn": "Dakkhin Tentulbaria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057472135701",
+                  "nameBn": "দক্ষিণ তেঁতুলবাড়িয়া",
+                  "nameEn": "Dakkhin Tentulbaria"
+                }
+              ],
+              "jlNo": "57"
+            },
+            {
+              "code": "376",
+              "bbsNewCode": "176",
+              "geoCode": "40574721376",
+              "nameBn": "ধানখোলা",
+              "nameEn": "Dhankhola",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057472137601",
+                  "nameBn": "ধানখোলা",
+                  "nameEn": "Dhankhola"
+                }
+              ],
+              "jlNo": "599"
+            },
+            {
+              "code": "396",
+              "bbsNewCode": "178",
+              "geoCode": "40574721396",
+              "nameBn": "ঢেপা",
+              "nameEn": "Dhepa",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057472139601",
+                  "nameBn": "ঢেপা",
+                  "nameEn": "Dhepa"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "161",
+                  "geoCode": "4057472139602",
+                  "nameBn": "পাঙ্গাশিপাড়া",
+                  "nameEn": "Pangashipara"
+                }
+              ],
+              "jlNo": "544"
+            },
+            {
+              "code": "444",
+              "bbsNewCode": "284",
+              "geoCode": "40574721444",
+              "nameBn": "গাড়াডোব",
+              "nameEn": "Garadob",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057472144402",
+                  "nameBn": "বাঁশবাড়িয়া",
+                  "nameEn": "Banshbaria"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "071",
+                  "geoCode": "4057472144401",
+                  "nameBn": "গাড়াডোব",
+                  "nameEn": "Garadob"
+                }
+              ],
+              "jlNo": "488"
+            },
+            {
+              "code": "531",
+              "bbsNewCode": "392",
+              "geoCode": "40574721531",
+              "nameBn": "জালশুকা",
+              "nameEn": "Jalshuka",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057472153101",
+                  "nameBn": "জালশুকা",
+                  "nameEn": "Jalshuka"
+                }
+              ],
+              "jlNo": "102"
+            },
+            {
+              "code": "569",
+              "bbsNewCode": "396",
+              "geoCode": "40574721569",
+              "nameBn": "যুগিন্দা",
+              "nameEn": "Juginda",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057472156901",
+                  "nameBn": "যুগিন্দা",
+                  "nameEn": "Juginda"
+                }
+              ],
+              "jlNo": "511"
+            },
+            {
+              "code": "618",
+              "bbsNewCode": "434",
+              "geoCode": "40574721618",
+              "nameBn": "কস বা",
+              "nameEn": "Kasba",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057472161802",
+                  "nameBn": "জালশুকা",
+                  "nameEn": "Jalshuka"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057472161801",
+                  "nameBn": "কস বা",
+                  "nameEn": "Kasba"
+                }
+              ],
+              "jlNo": "103"
+            },
+            {
+              "code": "676",
+              "bbsNewCode": "440",
+              "geoCode": "40574721676",
+              "nameBn": "কুচুইখালি",
+              "nameEn": "Kuchuikhali",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057472167602",
+                  "nameBn": "দিঘলকান্দি",
+                  "nameEn": "Dighalkandi"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "071",
+                  "geoCode": "4057472167603",
+                  "nameBn": "গুচ্ছগ্রাম",
+                  "nameEn": "Guchchhagram"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "112",
+                  "geoCode": "4057472167601",
+                  "nameBn": "কুচুইখালি",
+                  "nameEn": "Kuchuikhali"
+                }
+              ],
+              "jlNo": "555"
+            },
+            {
+              "code": "724",
+              "bbsNewCode": "511",
+              "geoCode": "40574721724",
+              "nameBn": "মহিষাখোলা",
+              "nameEn": "Mahishakhola",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057472172401",
+                  "nameBn": "মহিষাখোলা",
+                  "nameEn": "Mahishakhola"
+                }
+              ],
+              "jlNo": "58"
+            },
+            {
+              "code": "811",
+              "bbsNewCode": "554",
+              "geoCode": "40574721811",
+              "nameBn": "নিত্যানন্দপুর",
+              "nameEn": "Nityanandapur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "140",
+                  "geoCode": "4057472181101",
+                  "nameBn": "নিত্যানন্দপুর",
+                  "nameEn": "Nityanandapur"
+                }
+              ],
+              "jlNo": "60"
+            },
+            {
+              "code": "830",
+              "bbsNewCode": "621",
+              "geoCode": "40574721830",
+              "nameBn": "পাকুড়িয়া",
+              "nameEn": "Pakuria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "160",
+                  "geoCode": "4057472183001",
+                  "nameBn": "পাকুড়িয়া",
+                  "nameEn": "Pakuria"
+                }
+              ],
+              "jlNo": "53"
+            },
+            {
+              "code": "917",
+              "bbsNewCode": "732",
+              "geoCode": "40574721917",
+              "nameBn": "শানঘাট",
+              "nameEn": "Shanghat",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057472191702",
+                  "nameBn": "চান্দামারি",
+                  "nameEn": "Chandamari"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057472191701",
+                  "nameBn": "শানঘাট",
+                  "nameEn": "Shanghat"
+                }
+              ],
+              "jlNo": "101"
+            }
+          ]
+        },
+        {
+          "code": "42",
+          "bbsNewCode": "441",
+          "geoCode": "40574742",
+          "type": "union",
+          "nameBn": "কাথুলী",
+          "nameEn": "Kathuli",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "193",
+              "bbsNewCode": "087",
+              "geoCode": "40574742193",
+              "nameBn": "বিল ধলা",
+              "nameEn": "Bil Dhala",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057474219301",
+                  "nameBn": "খাসমহল",
+                  "nameEn": "Khashmahal"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "121",
+                  "geoCode": "4057474219303",
+                  "nameBn": "লক্ষ্মীনারায়ণপুর",
+                  "nameEn": "Lakkhinarayanpur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "182",
+                  "geoCode": "4057474219302",
+                  "nameBn": "রাধাগোবিন্দপুর",
+                  "nameEn": "Radhagobindapur"
+                },
+                {
+                  "code": "04",
+                  "bbsNewCode": "183",
+                  "geoCode": "4057474219304",
+                  "nameBn": "রংমহল",
+                  "nameEn": "Rangmahal"
+                }
+              ],
+              "jlNo": "4"
+            },
+            {
+              "code": "434",
+              "bbsNewCode": "283",
+              "geoCode": "40574742434",
+              "nameBn": "গাড়াবাড়িয়া",
+              "nameEn": "Garabaria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057474243401",
+                  "nameBn": "গাড়াবাড়িয়া",
+                  "nameEn": "Garabaria"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "181",
+                  "geoCode": "4057474243402",
+                  "nameBn": "রামকৃষ্ণপুর",
+                  "nameEn": "Ramkrishnapur"
+                }
+              ],
+              "jlNo": "2"
+            },
+            {
+              "code": "637",
+              "bbsNewCode": "436",
+              "geoCode": "40574742637",
+              "nameBn": "কাথুলী",
+              "nameEn": "Kathuli",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057474263701",
+                  "nameBn": "কাথুলী",
+                  "nameEn": "Kathuli"
+                }
+              ],
+              "jlNo": "1"
+            },
+            {
+              "code": "734",
+              "bbsNewCode": "512",
+              "geoCode": "40574742734",
+              "nameBn": "মাইলমারী",
+              "nameEn": "Mailmari",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057474273401",
+                  "nameBn": "মাইলমারী",
+                  "nameEn": "Mailmari"
+                }
+              ],
+              "jlNo": "8"
+            },
+            {
+              "code": "821",
+              "bbsNewCode": "552",
+              "geoCode": "40574742821",
+              "nameBn": "নওপাড়া",
+              "nameEn": "Naopara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "140",
+                  "geoCode": "4057474282101",
+                  "nameBn": "নওপাড়া",
+                  "nameEn": "Naopara"
+                }
+              ],
+              "jlNo": "5"
+            },
+            {
+              "code": "898",
+              "bbsNewCode": "727",
+              "geoCode": "40574742898",
+              "nameBn": "সহগলপুর",
+              "nameEn": "Sahagalpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057474289801",
+                  "nameBn": "সহগলপুর",
+                  "nameEn": "Sahagalpur"
+                }
+              ],
+              "jlNo": "3"
+            }
+          ]
+        },
+        {
+          "code": "52",
+          "bbsNewCode": "450",
+          "geoCode": "40574752",
+          "type": "union",
+          "nameBn": "কাজীপুর",
+          "nameEn": "Kazipur",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "144",
+              "bbsNewCode": "082",
+              "geoCode": "40574752144",
+              "nameBn": "বেতবাড়িয়া",
+              "nameEn": "Betbaria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057475214401",
+                  "nameBn": "বেতবাড়িয়া",
+                  "nameEn": "Betbaria"
+                },
+                {
+                  "code": "04",
+                  "bbsNewCode": "071",
+                  "geoCode": "4057475214404",
+                  "nameBn": "গুচ্ছগ্রাম",
+                  "nameEn": "Guchchhagram"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "142",
+                  "geoCode": "4057475214403",
+                  "nameBn": "নওদাপাড়া",
+                  "nameEn": "Naodapara"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "163",
+                  "geoCode": "4057475214402",
+                  "nameBn": "পীরতলা",
+                  "nameEn": "Pirtala"
+                }
+              ],
+              "jlNo": "24"
+            },
+            {
+              "code": "154",
+              "bbsNewCode": "083",
+              "geoCode": "40574752154",
+              "nameBn": "ভবানীপুর",
+              "nameEn": "Bhabanipur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057475215401",
+                  "nameBn": "ভবানীপুর",
+                  "nameEn": "Bhabanipur"
+                }
+              ],
+              "jlNo": "25"
+            },
+            {
+              "code": "212",
+              "bbsNewCode": "122",
+              "geoCode": "40574752212",
+              "nameBn": "চক চড়ালখালি",
+              "nameEn": "Chak Charalkhali",
+              "villages": [],
+              "jlNo": "22"
+            },
+            {
+              "code": "473",
+              "bbsNewCode": "321",
+              "geoCode": "40574752473",
+              "nameBn": "হাড়াভাঙ্গা",
+              "nameEn": "Harabhanga",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "080",
+                  "geoCode": "4057475247301",
+                  "nameBn": "হাড়াভাঙ্গা",
+                  "nameEn": "Harabhanga"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "141",
+                  "geoCode": "4057475247302",
+                  "nameBn": "নতুন ব্রজপুর",
+                  "nameEn": "Natun Brajapur"
+                }
+              ],
+              "jlNo": "19"
+            },
+            {
+              "code": "647",
+              "bbsNewCode": "437",
+              "geoCode": "40574752647",
+              "nameBn": "কাজীপুর",
+              "nameEn": "Kazipur",
+              "villages": [
+                {
+                  "code": "03",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057475264703",
+                  "nameBn": "ব্রজপুর",
+                  "nameEn": "Brajapur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057475264701",
+                  "nameBn": "কাজীপুর",
+                  "nameEn": "Kazipur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "192",
+                  "geoCode": "4057475264702",
+                  "nameBn": "সাহেবনগর",
+                  "nameEn": "Sahebnagar"
+                }
+              ],
+              "jlNo": "23"
+            }
+          ]
+        },
+        {
+          "code": "63",
+          "bbsNewCode": "509",
+          "geoCode": "40574763",
+          "type": "union",
+          "nameBn": "মটমুড়া",
+          "nameEn": "Matmura",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "019",
+              "bbsNewCode": "034",
+              "geoCode": "40574763019",
+              "nameBn": "আকুবপুর",
+              "nameEn": "Akubpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057476301901",
+                  "nameBn": "আকুবপুর",
+                  "nameEn": "Akubpur"
+                }
+              ],
+              "jlNo": "34"
+            },
+            {
+              "code": "106",
+              "bbsNewCode": "078",
+              "geoCode": "40574763106",
+              "nameBn": "বাওট",
+              "nameEn": "Baot",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057476310601",
+                  "nameBn": "বাওট",
+                  "nameEn": "Baot"
+                }
+              ],
+              "jlNo": "35"
+            },
+            {
+              "code": "280",
+              "bbsNewCode": "128",
+              "geoCode": "40574763280",
+              "nameBn": "চর আবরী",
+              "nameEn": "Char Abari",
+              "villages": [],
+              "jlNo": "73"
+            },
+            {
+              "code": "289",
+              "bbsNewCode": "129",
+              "geoCode": "40574763289",
+              "nameBn": "চর রাজনগর",
+              "nameEn": "Char Rajnagar",
+              "villages": [],
+              "jlNo": "74"
+            },
+            {
+              "code": "318",
+              "bbsNewCode": "131",
+              "geoCode": "40574763318",
+              "nameBn": "ছাতিয়ান",
+              "nameEn": "Chhatian",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057476331801",
+                  "nameBn": "ছাতিয়ান",
+                  "nameEn": "Chhatian"
+                }
+              ],
+              "jlNo": "36"
+            },
+            {
+              "code": "338",
+              "bbsNewCode": "172",
+              "geoCode": "40574763338",
+              "nameBn": "দক্ষিণ চর খলিশাকুন্ডি",
+              "nameEn": "Dakkhin Char Khalishakundi",
+              "villages": [],
+              "jlNo": "72"
+            },
+            {
+              "code": "347",
+              "bbsNewCode": "173",
+              "geoCode": "40574763347",
+              "nameBn": "দক্ষিণ চর গোয়ালগ্রাম",
+              "nameEn": "Dakkhin Chargoalgram",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057476334701",
+                  "nameBn": "চর গোয়ালগ্রাম",
+                  "nameEn": "Char Goalgram"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "131",
+                  "geoCode": "4057476334702",
+                  "nameBn": "মমিনপুর",
+                  "nameEn": "Maminpur"
+                }
+              ],
+              "jlNo": "30"
+            },
+            {
+              "code": "521",
+              "bbsNewCode": "325",
+              "geoCode": "40574763521",
+              "nameBn": "হোগলবাড়িয়া",
+              "nameEn": "Hogalbaria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "080",
+                  "geoCode": "4057476352101",
+                  "nameBn": "হোগলবাড়িয়া",
+                  "nameEn": "Hogalbaria"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057476352102",
+                  "nameBn": "শুকুরকান্দি",
+                  "nameEn": "Shukurkandi"
+                }
+              ],
+              "jlNo": "32"
+            },
+            {
+              "code": "589",
+              "bbsNewCode": "431",
+              "geoCode": "40574763589",
+              "nameBn": "কামারখালি",
+              "nameEn": "Kamarkhali",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057476358901",
+                  "nameBn": "কামারখালি",
+                  "nameEn": "Kamarkhali"
+                }
+              ],
+              "jlNo": "68"
+            },
+            {
+              "code": "666",
+              "bbsNewCode": "439",
+              "geoCode": "40574763666",
+              "nameBn": "কোদালকাটি",
+              "nameEn": "Kodalkati",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057476366601",
+                  "nameBn": "কোদালকাটি",
+                  "nameEn": "Kodalkati"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "181",
+                  "geoCode": "4057476366602",
+                  "nameBn": "রাজাপুর",
+                  "nameEn": "Rajapur"
+                }
+              ],
+              "jlNo": "71"
+            },
+            {
+              "code": "695",
+              "bbsNewCode": "442",
+              "geoCode": "40574763695",
+              "nameBn": "কুমারীডাঙ্গা",
+              "nameEn": "Kumaridanga",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057476369501",
+                  "nameBn": "কুমারীডাঙ্গা",
+                  "nameEn": "Kumaridanga"
+                }
+              ],
+              "jlNo": "70"
+            },
+            {
+              "code": "763",
+              "bbsNewCode": "515",
+              "geoCode": "40574763763",
+              "nameBn": "মটমুড়া",
+              "nameEn": "Matmura",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057476376301",
+                  "nameBn": "মটমুড়া",
+                  "nameEn": "Matmura"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "141",
+                  "geoCode": "4057476376302",
+                  "nameBn": "নওদা মটমুড়া",
+                  "nameEn": "Naoda Matmura"
+                }
+              ],
+              "jlNo": "27"
+            },
+            {
+              "code": "782",
+              "bbsNewCode": "517",
+              "geoCode": "40574763782",
+              "nameBn": "মোহাম্মদপুর",
+              "nameEn": "Mohammadpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057476378201",
+                  "nameBn": "মোহাম্মদপুর",
+                  "nameEn": "Mohammadpur"
+                }
+              ],
+              "jlNo": "31"
+            },
+            {
+              "code": "840",
+              "bbsNewCode": "622",
+              "geoCode": "40574763840",
+              "nameBn": "পশ্চিম চর গোয়ালগ্রাম",
+              "nameEn": "Pashchim Char Goalgram",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "160",
+                  "geoCode": "4057476384001",
+                  "nameBn": "পশ্চিম চর গোয়ালগ্রাম",
+                  "nameEn": ""
+                }
+              ],
+              "jlNo": "29"
+            },
+            {
+              "code": "850",
+              "bbsNewCode": "623",
+              "geoCode": "40574763850",
+              "nameBn": "পূর্ব চর গোয়ালগ্রাম",
+              "nameEn": "Purba Char Goalgaram",
+              "villages": [],
+              "jlNo": "28"
+            },
+            {
+              "code": "966",
+              "bbsNewCode": "734",
+              "geoCode": "40574763966",
+              "nameBn": "সিন্দুরকোটা",
+              "nameEn": "Sindurkota",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057476396601",
+                  "nameBn": "সিন্দুরকোটা",
+                  "nameEn": "Sindurkota"
+                }
+              ],
+              "jlNo": "69"
+            },
+            {
+              "code": "994",
+              "bbsNewCode": "803",
+              "geoCode": "40574763994",
+              "nameBn": "উত্তর চর খলিশাকুণ্ডী",
+              "nameEn": "Uttar Char Khalishakundi",
+              "villages": [],
+              "jlNo": "33"
+            }
+          ]
+        },
+        {
+          "code": "69",
+          "bbsNewCode": "675",
+          "geoCode": "40574769",
+          "type": "union",
+          "nameBn": "রায়পুর",
+          "nameEn": "Raypur",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "115",
+              "bbsNewCode": "079",
+              "geoCode": "40574769115",
+              "nameBn": "বড় বামন্দি",
+              "nameEn": "Bara Bamandi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057476911501",
+                  "nameBn": "বড় বামন্দি",
+                  "nameEn": "Bara Bamandi"
+                }
+              ],
+              "jlNo": "96"
+            },
+            {
+              "code": "260",
+              "bbsNewCode": "127",
+              "geoCode": "40574769260",
+              "nameBn": "চাঁদপুর",
+              "nameEn": "Chandpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057476926001",
+                  "nameBn": "চাঁদপুর",
+                  "nameEn": "Chandpur"
+                }
+              ],
+              "jlNo": "90"
+            },
+            {
+              "code": "309",
+              "bbsNewCode": "132",
+              "geoCode": "40574769309",
+              "nameBn": "ছোট বামন্দি",
+              "nameEn": "Chhota Bamandi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057476930901",
+                  "nameBn": "শিমুলতলা",
+                  "nameEn": "Shimultala"
+                }
+              ],
+              "jlNo": "93"
+            },
+            {
+              "code": "405",
+              "bbsNewCode": "179",
+              "geoCode": "40574769405",
+              "nameBn": "দুলালনগর",
+              "nameEn": "Dulalnagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057476940501",
+                  "nameBn": "দুলালনগর",
+                  "nameEn": "Dulalnagar"
+                }
+              ],
+              "jlNo": "91"
+            },
+            {
+              "code": "415",
+              "bbsNewCode": "213",
+              "geoCode": "40574769415",
+              "nameBn": "এলাঙ্গী",
+              "nameEn": "Elangi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "050",
+                  "geoCode": "4057476941501",
+                  "nameBn": "এলাঙ্গী",
+                  "nameEn": "Elangi"
+                }
+              ],
+              "jlNo": "98"
+            },
+            {
+              "code": "454",
+              "bbsNewCode": "286",
+              "geoCode": "40574769454",
+              "nameBn": "গোপালনগর",
+              "nameEn": "Gopalnagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057476945401",
+                  "nameBn": "গোপালনগর",
+                  "nameEn": "Gopalnagar"
+                }
+              ],
+              "jlNo": "94"
+            },
+            {
+              "code": "483",
+              "bbsNewCode": "322",
+              "geoCode": "40574769483",
+              "nameBn": "হাড়িয়াদহ",
+              "nameEn": "Hariadaha",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057476948302",
+                  "nameBn": "গোপালনগর",
+                  "nameEn": "Gopalnagar"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "081",
+                  "geoCode": "4057476948301",
+                  "nameBn": "হাড়িয়াদহ",
+                  "nameEn": "Hariadaha"
+                }
+              ],
+              "jlNo": "95"
+            },
+            {
+              "code": "492",
+              "bbsNewCode": "285",
+              "geoCode": "40574769492",
+              "nameBn": "গজারিয়া হেমায়েতপুর",
+              "nameEn": "Gazaria Hemayetpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057476949201",
+                  "nameBn": "গজারিয়া হেমায়েতপুর",
+                  "nameEn": "Gazaria Hemayetpur"
+                }
+              ],
+              "jlNo": "89"
+            },
+            {
+              "code": "598",
+              "bbsNewCode": "433",
+              "geoCode": "40574769598",
+              "nameBn": "কড়ুইগাছি",
+              "nameEn": "Karuigachhi",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057476959802",
+                  "nameBn": "ঝোড়পাড়া",
+                  "nameEn": "Jhorpara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057476959801",
+                  "nameBn": "কড়ুইগাছি",
+                  "nameEn": "Karuigachhi"
+                }
+              ],
+              "jlNo": "92"
+            },
+            {
+              "code": "879",
+              "bbsNewCode": "692",
+              "geoCode": "40574769879",
+              "nameBn": "রায়পুর",
+              "nameEn": "Raypur",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057476987902",
+                  "nameBn": "বাথানপাড়া",
+                  "nameEn": "Bathanpara"
+                },
+                {
+                  "code": "04",
+                  "bbsNewCode": "081",
+                  "geoCode": "4057476987904",
+                  "nameBn": "হেমায়েতপুর",
+                  "nameEn": "Hemayetpur"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "092",
+                  "geoCode": "4057476987903",
+                  "nameBn": "ইকুড়ি",
+                  "nameEn": "Ikuri"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "183",
+                  "geoCode": "4057476987901",
+                  "nameBn": "রায়পুর",
+                  "nameEn": "Raypur"
+                },
+                {
+                  "code": "05",
+                  "bbsNewCode": "184",
+                  "geoCode": "4057476987905",
+                  "nameBn": "রুয়েরকান্দি",
+                  "nameEn": "Ruerkandi"
+                }
+              ],
+              "jlNo": "88"
+            },
+            {
+              "code": "908",
+              "bbsNewCode": "731",
+              "geoCode": "40574769908",
+              "nameBn": "শালদহ",
+              "nameEn": "Shaldaha",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057476990802",
+                  "nameBn": "আনন্দবাস",
+                  "nameEn": "Anandabas"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057476990801",
+                  "nameBn": "শালদহ",
+                  "nameEn": "Shaldaha"
+                }
+              ],
+              "jlNo": "99"
+            }
+          ]
+        },
+        {
+          "code": "73",
+          "bbsNewCode": "709",
+          "geoCode": "40574773",
+          "type": "union",
+          "nameBn": "সাহারবাটি",
+          "nameEn": "Shaharbati",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "164",
+              "bbsNewCode": "086",
+              "geoCode": "40574773164",
+              "nameBn": "ভোমরদহ",
+              "nameEn": "Bhomardaha",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057477316401",
+                  "nameBn": "ভোমরদহ",
+                  "nameEn": "Bhomardaha"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "041",
+                  "geoCode": "4057477316402",
+                  "nameBn": "দুর্লভপুর",
+                  "nameEn": "Durlabhpur"
+                }
+              ],
+              "jlNo": "43"
+            },
+            {
+              "code": "386",
+              "bbsNewCode": "177",
+              "geoCode": "40574773386",
+              "nameBn": "ধর্মচাকী",
+              "nameEn": "Dharmachaki",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057477338601",
+                  "nameBn": "ধর্মচাকী",
+                  "nameEn": "Dharmachaki"
+                }
+              ],
+              "jlNo": "44"
+            },
+            {
+              "code": "502",
+              "bbsNewCode": "323",
+              "geoCode": "40574773502",
+              "nameBn": "হিজলবাড়িয়া",
+              "nameEn": "Hijalbaria",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057477350202",
+                  "nameBn": "ধর্মচাকী",
+                  "nameEn": "Dharmachaki"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "081",
+                  "geoCode": "4057477350201",
+                  "nameBn": "হিজলবাড়িয়া",
+                  "nameEn": "Hijalbaria"
+                }
+              ],
+              "jlNo": "45"
+            },
+            {
+              "code": "560",
+              "bbsNewCode": "395",
+              "geoCode": "40574773560",
+              "nameBn": "জোড়পুকুরিয়া",
+              "nameEn": "Jorpukuria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057477356001",
+                  "nameBn": "জোড়পুকুরিয়া",
+                  "nameEn": "Jorpukuria"
+                }
+              ],
+              "jlNo": "42"
+            },
+            {
+              "code": "685",
+              "bbsNewCode": "441",
+              "geoCode": "40574773685",
+              "nameBn": "কুলবাড়িয়া",
+              "nameEn": "Kulbaria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057477368501",
+                  "nameBn": "কুলবাড়িয়া",
+                  "nameEn": "Kulbaria"
+                }
+              ],
+              "jlNo": "7"
+            },
+            {
+              "code": "946",
+              "bbsNewCode": "730",
+              "geoCode": "40574773946",
+              "nameBn": "সাহারবাটী",
+              "nameEn": "Saharbati",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057477394601",
+                  "nameBn": "বাঁশবাড়িয়া",
+                  "nameEn": "Bansbaria"
+                },
+                {
+                  "code": "04",
+                  "bbsNewCode": "021",
+                  "geoCode": "4057477394604",
+                  "nameBn": "ভাটপাড়া",
+                  "nameEn": "Bhatpara"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "192",
+                  "geoCode": "4057477394603",
+                  "nameBn": "সাহারবাটী",
+                  "nameEn": "Saharbati"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "193",
+                  "geoCode": "4057477394602",
+                  "nameBn": "সাহারবাটী কলোনি",
+                  "nameEn": "Shaharbati Colony"
+                },
+                {
+                  "code": "05",
+                  "bbsNewCode": "194",
+                  "geoCode": "4057477394605",
+                  "nameBn": "সাহারবাটী গুচ্ছগ্রাম",
+                  "nameEn": "Shaharbati Guchchhagram"
+                }
+              ],
+              "jlNo": "6"
+            }
+          ]
+        },
+        {
+          "code": "84",
+          "bbsNewCode": "718",
+          "geoCode": "40574784",
+          "type": "union",
+          "nameBn": "ষোলটাকা",
+          "nameEn": "Sholataka",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "038",
+              "bbsNewCode": "036",
+              "geoCode": "40574784038",
+              "nameBn": "আমতৈল",
+              "nameEn": "Amtail",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057478403801",
+                  "nameBn": "আমতৈল",
+                  "nameEn": "Amtail"
+                }
+              ],
+              "jlNo": "84"
+            },
+            {
+              "code": "067",
+              "bbsNewCode": "073",
+              "geoCode": "40574784067",
+              "nameBn": "বহিলাগাড়ি",
+              "nameEn": "Bahilagari",
+              "villages": [],
+              "jlNo": "85"
+            },
+            {
+              "code": "125",
+              "bbsNewCode": "080",
+              "geoCode": "40574784125",
+              "nameBn": "বেনেপুকুর",
+              "nameEn": "Benepukur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057478412501",
+                  "nameBn": "বেনেপুকুর",
+                  "nameEn": "Benepukur"
+                }
+              ],
+              "jlNo": "64"
+            },
+            {
+              "code": "183",
+              "bbsNewCode": "085",
+              "geoCode": "40574784183",
+              "nameBn": "ভোলাডাঙ্গা",
+              "nameEn": "Bholadanga",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057478418301",
+                  "nameBn": "ভোলাডাঙ্গা",
+                  "nameEn": "Bholadanga"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "131",
+                  "geoCode": "4057478418302",
+                  "nameBn": "মানিকদিহি",
+                  "nameEn": "Manikdihi"
+                }
+              ],
+              "jlNo": "75"
+            },
+            {
+              "code": "202",
+              "bbsNewCode": "121",
+              "geoCode": "40574784202",
+              "nameBn": "চক আমতৈল",
+              "nameEn": "Chak Amtail",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057478420201",
+                  "nameBn": "চক আমতৈল",
+                  "nameEn": "Chak Amtail"
+                }
+              ],
+              "jlNo": "77"
+            },
+            {
+              "code": "222",
+              "bbsNewCode": "123",
+              "geoCode": "40574784222",
+              "nameBn": "চক এলাঙ্গী",
+              "nameEn": "Chak Elangi",
+              "villages": [],
+              "jlNo": "87"
+            },
+            {
+              "code": "241",
+              "bbsNewCode": "125",
+              "geoCode": "40574784241",
+              "nameBn": "চক কুঞ্জনগর",
+              "nameEn": "Chak Kunjanagar",
+              "villages": [],
+              "jlNo": "81"
+            },
+            {
+              "code": "270",
+              "bbsNewCode": "130",
+              "geoCode": "40574784270",
+              "nameBn": "চেঙ্গাড়া",
+              "nameEn": "Chengara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057478427001",
+                  "nameBn": "চেঙ্গাড়া",
+                  "nameEn": "Chengara"
+                }
+              ],
+              "jlNo": "62"
+            },
+            {
+              "code": "540",
+              "bbsNewCode": "393",
+              "geoCode": "40574784540",
+              "nameBn": "ঝোড়পাড়া",
+              "nameEn": "Jhorpara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057478454001",
+                  "nameBn": "ঝোড়পাড়া",
+                  "nameEn": "Jhorpara"
+                }
+              ],
+              "jlNo": "76"
+            },
+            {
+              "code": "550",
+              "bbsNewCode": "394",
+              "geoCode": "40574784550",
+              "nameBn": "যুগিরগোফা",
+              "nameEn": "Jogirgofa",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057478455001",
+                  "nameBn": "যুগিরগোফা",
+                  "nameEn": "Jogirgofa"
+                }
+              ],
+              "jlNo": "65"
+            },
+            {
+              "code": "627",
+              "bbsNewCode": "435",
+              "geoCode": "40574784627",
+              "nameBn": "কাষ্টদহ",
+              "nameEn": "Kashtadaha",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057478462701",
+                  "nameBn": "কাষ্টদহ",
+                  "nameEn": "Kashtadaha"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "131",
+                  "geoCode": "4057478462702",
+                  "nameBn": "মহেশপুর",
+                  "nameEn": "Maheshpur"
+                }
+              ],
+              "jlNo": "63"
+            },
+            {
+              "code": "656",
+              "bbsNewCode": "438",
+              "geoCode": "40574784656",
+              "nameBn": "কেশবনগর",
+              "nameEn": "Keshabnagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057478465601",
+                  "nameBn": "কেশবনগর",
+                  "nameEn": "Keshabnagar"
+                }
+              ],
+              "jlNo": "83"
+            },
+            {
+              "code": "705",
+              "bbsNewCode": "443",
+              "geoCode": "40574784705",
+              "nameBn": "কুঞ্জনগর",
+              "nameEn": "Kunjanagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057478470501",
+                  "nameBn": "কুঞ্জনগর",
+                  "nameEn": "Kunjanagar"
+                }
+              ],
+              "jlNo": "79"
+            },
+            {
+              "code": "743",
+              "bbsNewCode": "513",
+              "geoCode": "40574784743",
+              "nameBn": "মানিকদি হুদা",
+              "nameEn": "Manikdi Huda",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "080",
+                  "geoCode": "4057478474301",
+                  "nameBn": "হুদাপাড়া",
+                  "nameEn": "Hudapara"
+                }
+              ],
+              "jlNo": "80"
+            },
+            {
+              "code": "753",
+              "bbsNewCode": "514",
+              "geoCode": "40574784753",
+              "nameBn": "মানিকদিহি",
+              "nameEn": "Manikdihi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057478475301",
+                  "nameBn": "মানিকদিহি",
+                  "nameEn": "Manikdihi"
+                }
+              ],
+              "jlNo": "82"
+            },
+            {
+              "code": "772",
+              "bbsNewCode": "516",
+              "geoCode": "40574784772",
+              "nameBn": "মিনাপাড়া",
+              "nameEn": "Minapara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057478477201",
+                  "nameBn": "মিনাপাড়া",
+                  "nameEn": "Minapara"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057478477202",
+                  "nameBn": "শিমুলতলা",
+                  "nameEn": "Shimultala"
+                }
+              ],
+              "jlNo": "78"
+            },
+            {
+              "code": "888",
+              "bbsNewCode": "693",
+              "geoCode": "40574784888",
+              "nameBn": "রুয়েরকান্দি",
+              "nameEn": "Ruerkandi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "180",
+                  "geoCode": "4057478488801",
+                  "nameBn": "রুয়েরকান্দি",
+                  "nameEn": "Ruerkandi"
+                }
+              ],
+              "jlNo": "86"
+            },
+            {
+              "code": "927",
+              "bbsNewCode": "728",
+              "geoCode": "40574784927",
+              "nameBn": "সহরাবাড়িয়া",
+              "nameEn": "Saharabaria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057478492701",
+                  "nameBn": "সহরাবাড়িয়া",
+                  "nameEn": "Saharabaria"
+                }
+              ],
+              "jlNo": "67"
+            },
+            {
+              "code": "956",
+              "bbsNewCode": "733",
+              "geoCode": "40574784956",
+              "nameBn": "ষোলটাকা",
+              "nameEn": "Sholataka",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057478495601",
+                  "nameBn": "ষোলটাকা",
+                  "nameEn": "Sholataka"
+                }
+              ],
+              "jlNo": "66"
+            }
+          ]
+        },
+        {
+          "code": "94",
+          "bbsNewCode": "744",
+          "geoCode": "40574794",
+          "type": "union",
+          "nameBn": "তেঁতুলবাড়িয়া",
+          "nameEn": "Tentulbaria",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "231",
+              "bbsNewCode": "124",
+              "geoCode": "40574794231",
+              "nameBn": "চক কল্যাণপুর",
+              "nameEn": "Chak Kalyanpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057479423101",
+                  "nameBn": "চক কল্যাণপুর",
+                  "nameEn": "Chak Kalyanpur"
+                }
+              ],
+              "jlNo": "13"
+            },
+            {
+              "code": "463",
+              "bbsNewCode": "287",
+              "geoCode": "40574794463",
+              "nameBn": "গোসাঁইডুবি",
+              "nameEn": "Gosaindubi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057479446301",
+                  "nameBn": "গোসাঁইডুবি",
+                  "nameEn": "Gosaindubi"
+                }
+              ],
+              "jlNo": "20"
+            },
+            {
+              "code": "511",
+              "bbsNewCode": "324",
+              "geoCode": "40574794511",
+              "nameBn": "হিন্দা",
+              "nameEn": "Hinda",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "080",
+                  "geoCode": "4057479451101",
+                  "nameBn": "হিন্দা",
+                  "nameEn": "Hinda"
+                }
+              ],
+              "jlNo": "9"
+            },
+            {
+              "code": "579",
+              "bbsNewCode": "430",
+              "geoCode": "40574794579",
+              "nameBn": "কল্যাণপুর",
+              "nameEn": "Kalyanpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057479457901",
+                  "nameBn": "কল্যাণপুর",
+                  "nameEn": "Kalyanpur"
+                }
+              ],
+              "jlNo": "18"
+            },
+            {
+              "code": "608",
+              "bbsNewCode": "432",
+              "geoCode": "40574794608",
+              "nameBn": "করমদী",
+              "nameEn": "Karamdi",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057479460802",
+                  "nameBn": "ভরাট",
+                  "nameEn": "Bharat"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057479460801",
+                  "nameBn": "করমদী",
+                  "nameEn": "Karamdi"
+                }
+              ],
+              "jlNo": "12"
+            },
+            {
+              "code": "859",
+              "bbsNewCode": "690",
+              "geoCode": "40574794859",
+              "nameBn": "রামদেবপুর",
+              "nameEn": "Ramdebpur",
+              "villages": [
+                {
+                  "code": "03",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057479485903",
+                  "nameBn": "গরীবপুর",
+                  "nameEn": "Garibpur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "091",
+                  "geoCode": "4057479485902",
+                  "nameBn": "ইসলামপুর",
+                  "nameEn": "Islampur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "182",
+                  "geoCode": "4057479485901",
+                  "nameBn": "রামদেবপুর",
+                  "nameEn": "Ramdebpur"
+                }
+              ],
+              "jlNo": "11"
+            },
+            {
+              "code": "937",
+              "bbsNewCode": "729",
+              "geoCode": "40574794937",
+              "nameBn": "সহড়াতলা",
+              "nameEn": "Saharatala",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057479493701",
+                  "nameBn": "সহড়াতলা",
+                  "nameEn": "Saharatala"
+                }
+              ],
+              "jlNo": "21"
+            },
+            {
+              "code": "975",
+              "bbsNewCode": "768",
+              "geoCode": "40574794975",
+              "nameBn": "তেঁতুলবাড়িয়া",
+              "nameEn": "Tentulbaria",
+              "villages": [
+                {
+                  "code": "03",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057479497503",
+                  "nameBn": "মথুরাপুর",
+                  "nameEn": "Mathurapur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "161",
+                  "geoCode": "4057479497502",
+                  "nameBn": "পলাশীপাড়া",
+                  "nameEn": "Palashipara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "202",
+                  "geoCode": "4057479497501",
+                  "nameBn": "তেঁতুলবাড়িয়া",
+                  "nameEn": "Tentulbaria"
+                }
+              ],
+              "jlNo": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "60",
+      "geoCode": "405760",
+      "nameBn": "মুজিবনগর",
+      "nameEn": "Mujibnagar",
+      "unions": [
+        {
+          "code": "28",
+          "bbsNewCode": "142",
+          "geoCode": "40576028",
+          "type": "union",
+          "nameBn": "বাগোয়ান",
+          "nameEn": "Bagoan",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "041",
+              "bbsNewCode": "037",
+              "geoCode": "40576028041",
+              "nameBn": "আনন্দবাস",
+              "nameEn": "Anandabas",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057602804101",
+                  "nameBn": "আনন্দবাস",
+                  "nameEn": "Anandabas"
+                }
+              ],
+              "jlNo": "31"
+            },
+            {
+              "code": "072",
+              "bbsNewCode": "075",
+              "geoCode": "40576028072",
+              "nameBn": "বাগোয়ান",
+              "nameEn": "Bagoan",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057602807201",
+                  "nameBn": "বাগোয়ান",
+                  "nameEn": "Bagoan"
+                }
+              ],
+              "jlNo": "322"
+            },
+            {
+              "code": "093",
+              "bbsNewCode": "076",
+              "geoCode": "40576028093",
+              "nameBn": "বল্লভপুর",
+              "nameEn": "Ballabhpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057602809301",
+                  "nameBn": "বল্লভপুর",
+                  "nameEn": "Ballabhpur"
+                }
+              ],
+              "jlNo": "39"
+            },
+            {
+              "code": "196",
+              "bbsNewCode": "078",
+              "geoCode": "40576028196",
+              "nameBn": "ভবরপাড়া",
+              "nameEn": "Bhabarpara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057602819601",
+                  "nameBn": "ভবরপাড়া",
+                  "nameEn": "Bhabarpara"
+                }
+              ],
+              "jlNo": "28"
+            },
+            {
+              "code": "321",
+              "bbsNewCode": "154",
+              "geoCode": "40576028321",
+              "nameBn": "দরি জগন্নাথপুর",
+              "nameEn": "Dari Jagannathpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "200",
+                  "geoCode": "4057602832101",
+                  "nameBn": "তারানগর",
+                  "nameEn": "Taranagar"
+                }
+              ],
+              "jlNo": "33"
+            },
+            {
+              "code": "352",
+              "bbsNewCode": "156",
+              "geoCode": "40576028352",
+              "nameBn": "ঢোলমারী",
+              "nameEn": "Dholmari",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057602835201",
+                  "nameBn": "ঢোলমারী",
+                  "nameEn": "Dholmari"
+                }
+              ],
+              "jlNo": "37"
+            },
+            {
+              "code": "487",
+              "bbsNewCode": "377",
+              "geoCode": "40576028487",
+              "nameBn": "জয়পুর",
+              "nameEn": "Joypur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057602848701",
+                  "nameBn": "জয়পুর",
+                  "nameEn": "Joypur"
+                }
+              ],
+              "jlNo": "34"
+            },
+            {
+              "code": "632",
+              "bbsNewCode": "489",
+              "geoCode": "40576028632",
+              "nameBn": "মাঝপাড়া",
+              "nameEn": "Majhpara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057602863201",
+                  "nameBn": "মাঝপাড়া",
+                  "nameEn": "Majhpara"
+                }
+              ],
+              "jlNo": "30"
+            },
+            {
+              "code": "642",
+              "bbsNewCode": "490",
+              "geoCode": "40576028642",
+              "nameBn": "মানিকনগর",
+              "nameEn": "Maniknagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057602864201",
+                  "nameBn": "মানিকনগর",
+                  "nameEn": "Maniknagar"
+                }
+              ],
+              "jlNo": "27"
+            },
+            {
+              "code": "829",
+              "bbsNewCode": "675",
+              "geoCode": "40576028829",
+              "nameBn": "রতনপুর",
+              "nameEn": "Ratanpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "180",
+                  "geoCode": "4057602882901",
+                  "nameBn": "রতনপুর",
+                  "nameEn": "Ratanpur"
+                }
+              ],
+              "jlNo": "36"
+            },
+            {
+              "code": "891",
+              "bbsNewCode": "713",
+              "geoCode": "40576028891",
+              "nameBn": "সোনাপুর",
+              "nameEn": "Sonapur",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "140",
+                  "geoCode": "4057602889102",
+                  "nameBn": "নাজিরাকোনা",
+                  "nameEn": "Najirakona"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057602889101",
+                  "nameBn": "সোনাপুর",
+                  "nameEn": "Sonapur"
+                }
+              ],
+              "jlNo": "29"
+            },
+            {
+              "code": "953",
+              "bbsNewCode": "750",
+              "geoCode": "40576028953",
+              "nameBn": "তারানগর",
+              "nameEn": "Taranagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "200",
+                  "geoCode": "4057602895301",
+                  "nameBn": "তারানগর",
+                  "nameEn": "Taranagar"
+                }
+              ],
+              "jlNo": "35"
+            }
+          ]
+        },
+        {
+          "code": "47",
+          "bbsNewCode": "209",
+          "geoCode": "40576047",
+          "type": "union",
+          "nameBn": "দারিয়াপুর",
+          "nameEn": "Dariapur",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "023",
+              "bbsNewCode": "117",
+              "geoCode": "40576047023",
+              "nameBn": "চক গোপীনাথপুর",
+              "nameEn": "Chak Gopinathpur",
+              "villages": [],
+              "jlNo": "23"
+            },
+            {
+              "code": "207",
+              "bbsNewCode": "079",
+              "geoCode": "40576047207",
+              "nameBn": "বিদ্যাধরপুর",
+              "nameEn": "Bidyadharpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057604720701",
+                  "nameBn": "বিদ্যাধরপুর",
+                  "nameEn": "Bidyadharpur"
+                }
+              ],
+              "jlNo": "44"
+            },
+            {
+              "code": "331",
+              "bbsNewCode": "155",
+              "geoCode": "40576047331",
+              "nameBn": "দারিয়াপুর",
+              "nameEn": "Dariapur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057604733101",
+                  "nameBn": "দারিয়াপুর",
+                  "nameEn": "Dariapur"
+                }
+              ],
+              "jlNo": "20"
+            },
+            {
+              "code": "373",
+              "bbsNewCode": "267",
+              "geoCode": "40576047373",
+              "nameBn": "গৌরীনগর",
+              "nameEn": "Gourinagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057604737301",
+                  "nameBn": "গৌরীনগর",
+                  "nameEn": "Gourinagar"
+                }
+              ],
+              "jlNo": "25"
+            },
+            {
+              "code": "424",
+              "bbsNewCode": "266",
+              "geoCode": "40576047424",
+              "nameBn": "গোপীনাথপুর",
+              "nameEn": "Gopinathpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057604742401",
+                  "nameBn": "গোপীনাথপুর",
+                  "nameEn": "Gopinathpur"
+                }
+              ],
+              "jlNo": "24"
+            },
+            {
+              "code": "559",
+              "bbsNewCode": "414",
+              "geoCode": "40576047559",
+              "nameBn": "খাঁপুর",
+              "nameEn": "Khanpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057604755901",
+                  "nameBn": "খাঁপুর",
+                  "nameEn": "Khanpur"
+                }
+              ],
+              "jlNo": "21"
+            },
+            {
+              "code": "715",
+              "bbsNewCode": "600",
+              "geoCode": "40576047715",
+              "nameBn": "পুরন্দরপুর",
+              "nameEn": "Purandarpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "160",
+                  "geoCode": "4057604771501",
+                  "nameBn": "পুরন্দরপুর",
+                  "nameEn": "Purandarpur"
+                }
+              ],
+              "jlNo": "22"
+            }
+          ]
+        },
+        {
+          "code": "76",
+          "bbsNewCode": "507",
+          "geoCode": "40576076",
+          "type": "union",
+          "nameBn": "মহাজনপুর",
+          "nameEn": "Mahajanpur",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "062",
+              "bbsNewCode": "074",
+              "geoCode": "40576076062",
+              "nameBn": "বাবুপুর",
+              "nameEn": "Babupur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057607606201",
+                  "nameBn": "বাবুপুর",
+                  "nameEn": "Babupur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "161",
+                  "geoCode": "4057607606202",
+                  "nameBn": "পরানপুর",
+                  "nameEn": "Paranpur"
+                }
+              ],
+              "jlNo": "71"
+            },
+            {
+              "code": "414",
+              "bbsNewCode": "265",
+              "geoCode": "40576076414",
+              "nameBn": "গোপালপুর",
+              "nameEn": "Gopalpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057607641401",
+                  "nameBn": "গোপালপুর",
+                  "nameEn": "Gopalpur"
+                }
+              ],
+              "jlNo": "85"
+            },
+            {
+              "code": "476",
+              "bbsNewCode": "376",
+              "geoCode": "40576076476",
+              "nameBn": "যতারপুর",
+              "nameEn": "Jatarpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057607647601",
+                  "nameBn": "যতারপুর",
+                  "nameEn": "Jatarpur"
+                }
+              ],
+              "jlNo": "74"
+            },
+            {
+              "code": "580",
+              "bbsNewCode": "415",
+              "geoCode": "40576076580",
+              "nameBn": "কোমরপুর",
+              "nameEn": "Komarpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057607658001",
+                  "nameBn": "কোমরপুর",
+                  "nameEn": "Komarpur"
+                }
+              ],
+              "jlNo": "73"
+            },
+            {
+              "code": "621",
+              "bbsNewCode": "488",
+              "geoCode": "40576076621",
+              "nameBn": "মহাজনপুর",
+              "nameEn": "Mahajanpur",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057607662102",
+                  "nameBn": "কোমরপুর",
+                  "nameEn": "Komarpur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "131",
+                  "geoCode": "4057607662101",
+                  "nameBn": "মহাজনপুর",
+                  "nameEn": "Mahajanpur"
+                }
+              ],
+              "jlNo": "72"
+            }
+          ]
+        },
+        {
+          "code": "85",
+          "bbsNewCode": "516",
+          "geoCode": "40576085",
+          "type": "union",
+          "nameBn": "মোনাখালী",
+          "nameEn": "Monakhali",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "186",
+              "bbsNewCode": "077",
+              "geoCode": "40576085186",
+              "nameBn": "ভবানীপুর",
+              "nameEn": "Bhabanipur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057608518601",
+                  "nameBn": "ভবানীপুর",
+                  "nameEn": "Bhabanipur"
+                }
+              ],
+              "jlNo": "40"
+            },
+            {
+              "code": "228",
+              "bbsNewCode": "080",
+              "geoCode": "40576085228",
+              "nameBn": "বিশ্বনাথপুর",
+              "nameEn": "Bishwanathpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057608522801",
+                  "nameBn": "বিশ্বনাথপুর",
+                  "nameEn": "Bishwanathpur"
+                }
+              ],
+              "jlNo": "42"
+            },
+            {
+              "code": "684",
+              "bbsNewCode": "491",
+              "geoCode": "40576085684",
+              "nameBn": "মোনাখালী",
+              "nameEn": "Monakhali",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057608568401",
+                  "nameBn": "মোনাখালী",
+                  "nameEn": "Monakhali"
+                }
+              ],
+              "jlNo": "43"
+            },
+            {
+              "code": "798",
+              "bbsNewCode": "673",
+              "geoCode": "40576085798",
+              "nameBn": "রামনগর",
+              "nameEn": "Ramnagar",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057608579802",
+                  "nameBn": "গোপালনগর",
+                  "nameEn": "Gopalnagar"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "181",
+                  "geoCode": "4057608579801",
+                  "nameBn": "রামনগর",
+                  "nameEn": "Ramnagar"
+                }
+              ],
+              "jlNo": "26"
+            },
+            {
+              "code": "818",
+              "bbsNewCode": "674",
+              "geoCode": "40576085818",
+              "nameBn": "রসিকপুর",
+              "nameEn": "Rasikpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "180",
+                  "geoCode": "4057608581801",
+                  "nameBn": "রসিকপুর",
+                  "nameEn": "Rasikpur"
+                }
+              ],
+              "jlNo": "38"
+            },
+            {
+              "code": "870",
+              "bbsNewCode": "712",
+              "geoCode": "40576085870",
+              "nameBn": "শিবপুর",
+              "nameEn": "Shibpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057608587001",
+                  "nameBn": "শিবপুর",
+                  "nameEn": "Shibpur"
+                }
+              ],
+              "jlNo": "41"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "87",
+      "geoCode": "405787",
+      "nameBn": "মেহেরপুর সদর",
+      "nameEn": "Meherpur Sadar",
+      "unions": [
+        {
+          "code": "33",
+          "geoCode": "40578733",
+          "type": "pourashava",
+          "nameBn": "মেহেরপুর পৌরসভা",
+          "nameEn": "Meherpur Pourasabha",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "066",
+              "bbsNewCode": "489",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "034",
+                  "bbsNewCode": "034",
+                  "geoCode": "40578733066034",
+                  "nameBn": "কোর্টপাড়া (অংশ)",
+                  "nameEn": "Courtpara (Part)",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "046",
+                  "bbsNewCode": "046",
+                  "geoCode": "40578733066046",
+                  "nameBn": "দক্ষিণ বোসপাড়া",
+                  "nameEn": "Dakkhin Bosepara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "047",
+                  "bbsNewCode": "047",
+                  "geoCode": "40578733066047",
+                  "nameBn": "দক্ষিণ ঘাটপাড়া",
+                  "nameEn": "Dakkhin Ghatpara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "121",
+                  "bbsNewCode": "121",
+                  "geoCode": "40578733066121",
+                  "nameBn": "কাঁসারীপাড়া",
+                  "nameEn": "Kansaripara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "145",
+                  "bbsNewCode": "145",
+                  "geoCode": "40578733066145",
+                  "nameBn": "মিশনপাড়া",
+                  "nameEn": "Missionpara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "176",
+                  "bbsNewCode": "176",
+                  "geoCode": "40578733066176",
+                  "nameBn": "পেয়াদাপাড়া",
+                  "nameEn": "Peyadapara",
+                  "ward": "১নং ওয়ার্ড"
+                },
+                {
+                  "code": "177",
+                  "bbsNewCode": "177",
+                  "geoCode": "40578733066177",
+                  "nameBn": "পুরাতন পোস্ট অফিসপাড়া",
+                  "nameEn": "Puratan Post Officepara",
+                  "ward": "১নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "১নং ওয়ার্ড"
+            },
+            {
+              "code": "066",
+              "bbsNewCode": "492",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "020",
+                  "bbsNewCode": "020",
+                  "geoCode": "40578733066020",
+                  "nameBn": "বোসপাড়া",
+                  "nameEn": "Bosepara",
+                  "ward": "২নং ওয়ার্ড"
+                },
+                {
+                  "code": "041",
+                  "bbsNewCode": "041",
+                  "geoCode": "40578733066041",
+                  "nameBn": "দক্ষিণ মুখার্জীপাড়া",
+                  "nameEn": "Dakkhin Mukherjeepara",
+                  "ward": "২নং ওয়ার্ড"
+                },
+                {
+                  "code": "072",
+                  "bbsNewCode": "072",
+                  "geoCode": "40578733066072",
+                  "nameBn": "গর্ভ: গার্লস স্কুলপাড়া",
+                  "nameEn": "Govt. Girls Schoolpara",
+                  "ward": "২নং ওয়ার্ড"
+                },
+                {
+                  "code": "083",
+                  "bbsNewCode": "083",
+                  "geoCode": "40578733066083",
+                  "nameBn": "হালদারপাড়া",
+                  "nameEn": "Haldarpara",
+                  "ward": "২নং ওয়ার্ড"
+                },
+                {
+                  "code": "134",
+                  "bbsNewCode": "134",
+                  "geoCode": "40578733066134",
+                  "nameBn": "মেথরপাড়া",
+                  "nameEn": "Metharpara",
+                  "ward": "২নং ওয়ার্ড"
+                },
+                {
+                  "code": "215",
+                  "bbsNewCode": "215",
+                  "geoCode": "40578733066215",
+                  "nameBn": "উত্তর ঘাটপাড়া",
+                  "nameEn": "Uttar Ghatpara",
+                  "ward": "২নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "২নং ওয়ার্ড"
+            },
+            {
+              "code": "100",
+              "bbsNewCode": "125",
+              "geoCode": "40578733100",
+              "nameBn": "চাঁদপুর (অংশ)",
+              "nameEn": "Chandpur (Part)",
+              "villages": [
+                {
+                  "code": "020",
+                  "bbsNewCode": "020",
+                  "geoCode": "40578733100020",
+                  "nameBn": "বড় বাজারপাড়া (অংশ)",
+                  "nameEn": "Bara Bazarpara (Part)",
+                  "ward": "২নং ওয়ার্ড"
+                },
+                {
+                  "code": "199",
+                  "bbsNewCode": "199",
+                  "geoCode": "40578733100199",
+                  "nameBn": "শাহজীপাড়া (অংশ)",
+                  "nameEn": "Shahjipara (Part)",
+                  "ward": "২নং ওয়ার্ড"
+                },
+                {
+                  "code": "212",
+                  "bbsNewCode": "212",
+                  "geoCode": "40578733100212",
+                  "nameBn": "থানাপাড়া",
+                  "nameEn": "Thanapara",
+                  "ward": "২নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "50",
+              "ward": "২নং ওয়ার্ড"
+            },
+            {
+              "code": "066",
+              "bbsNewCode": "489",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "045",
+                  "bbsNewCode": "045",
+                  "geoCode": "40578733066045",
+                  "nameBn": "দক্ষিণ বেড়পাড়া (অংশ)",
+                  "nameEn": "Dakkhin Berpara (Part)",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "208",
+                  "bbsNewCode": "208",
+                  "geoCode": "40578733066208",
+                  "nameBn": "শাহজীপাড়া (অংশ)",
+                  "nameEn": "Shahjipara (Part)",
+                  "ward": "৩নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "৩নং ওয়ার্ড"
+            },
+            {
+              "code": "100",
+              "bbsNewCode": "125",
+              "geoCode": "40578733100",
+              "nameBn": "চাঁদপুর (অংশ)",
+              "nameEn": "Chandpur (Part)",
+              "villages": [
+                {
+                  "code": "041",
+                  "bbsNewCode": "041",
+                  "geoCode": "40578733100041",
+                  "nameBn": "দক্ষিণ বেড়পাড়া (অংশ)",
+                  "nameEn": "Dakkhin Berpara (Part)",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "042",
+                  "bbsNewCode": "042",
+                  "geoCode": "40578733100042",
+                  "nameBn": "দক্ষিণ খানপাড়া",
+                  "nameEn": "Dakkhin Khanpara",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "043",
+                  "bbsNewCode": "043",
+                  "geoCode": "40578733100043",
+                  "nameBn": "দক্ষিণ তাঁতীপাড়া",
+                  "nameEn": "Dakkhin Tantipara",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "044",
+                  "bbsNewCode": "044",
+                  "geoCode": "40578733100044",
+                  "nameBn": "দাঙ্গাপাড়া",
+                  "nameEn": "Dangapara",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "138",
+                  "bbsNewCode": "138",
+                  "geoCode": "40578733100138",
+                  "nameBn": "মুখার্জীপাড়া",
+                  "nameEn": "Mukharjeepara",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "200",
+                  "bbsNewCode": "200",
+                  "geoCode": "40578733100200",
+                  "nameBn": "শাহজীপাড়া (অংশ)",
+                  "nameEn": "Shahjipara (Part)",
+                  "ward": "৩নং ওয়ার্ড"
+                },
+                {
+                  "code": "227",
+                  "bbsNewCode": "227",
+                  "geoCode": "40578733100227",
+                  "nameBn": "উত্তর থানাপাড়া",
+                  "nameEn": "Uttar Thanapara",
+                  "ward": "৩নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "50",
+              "ward": "৩নং ওয়ার্ড"
+            },
+            {
+              "code": "066",
+              "bbsNewCode": "493",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "210",
+                  "bbsNewCode": "210",
+                  "geoCode": "40578733066210",
+                  "nameBn": "উত্তর কাথুলী সড়ক (অংশ)",
+                  "nameEn": "Uttar Kathuli Sarak (Part)",
+                  "ward": "৪নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "৪নং ওয়ার্ড"
+            },
+            {
+              "code": "100",
+              "bbsNewCode": "125",
+              "geoCode": "40578733100",
+              "nameBn": "চাঁদপুর (অংশ)",
+              "nameEn": "Chandpur (Part)",
+              "villages": [
+                {
+                  "code": "065",
+                  "bbsNewCode": "065",
+                  "geoCode": "40578733100065",
+                  "nameBn": "ফুলবাগানপাড়া",
+                  "nameEn": "Fulbaganpara",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "086",
+                  "bbsNewCode": "086",
+                  "geoCode": "40578733100086",
+                  "nameBn": "হঠাৎপাড়া",
+                  "nameEn": "Hathatpara",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "137",
+                  "bbsNewCode": "137",
+                  "geoCode": "40578733100137",
+                  "nameBn": "মাঠপাড়া",
+                  "nameEn": "Mathpara",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "201",
+                  "bbsNewCode": "201",
+                  "geoCode": "40578733100201",
+                  "nameBn": "শেখপাড়া",
+                  "nameEn": "Sheikhpara",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "223",
+                  "bbsNewCode": "223",
+                  "geoCode": "40578733100223",
+                  "nameBn": "উত্তর বেড়পাড়া",
+                  "nameEn": "Uttar Berpara",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "224",
+                  "bbsNewCode": "224",
+                  "geoCode": "40578733100224",
+                  "nameBn": "উত্তর কাথুলী সড়ক (অংশ)",
+                  "nameEn": "Uttar Kathuli Sarak (Part)",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "225",
+                  "bbsNewCode": "225",
+                  "geoCode": "40578733100225",
+                  "nameBn": "উত্তর খানপাড়া",
+                  "nameEn": "Uttar Khanpara",
+                  "ward": "৪নং ওয়ার্ড"
+                },
+                {
+                  "code": "226",
+                  "bbsNewCode": "226",
+                  "geoCode": "40578733100226",
+                  "nameBn": "উত্তর তাঁতীপাড়া",
+                  "nameEn": "Uttar Tantipara",
+                  "ward": "৪নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "50",
+              "ward": "৪নং ওয়ার্ড"
+            },
+            {
+              "code": "999",
+              "bbsNewCode": "411",
+              "geoCode": "40578733999",
+              "nameBn": "কালাচাঁদপুর",
+              "nameEn": "Kalachandpur",
+              "villages": [
+                {
+                  "code": "110",
+                  "bbsNewCode": "110",
+                  "geoCode": "40578733999110",
+                  "nameBn": "কালাচাঁদপুর",
+                  "nameEn": "Kalachandpur",
+                  "ward": "৪নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "51",
+              "ward": "৪নং ওয়ার্ড"
+            },
+            {
+              "code": "066",
+              "bbsNewCode": "489",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "020",
+                  "bbsNewCode": "020",
+                  "geoCode": "40578733066020",
+                  "nameBn": "বিএডিসি পাড়া",
+                  "nameEn": "Badc Para",
+                  "ward": "৫নং ওয়ার্ড"
+                },
+                {
+                  "code": "022",
+                  "bbsNewCode": "022",
+                  "geoCode": "40578733066022",
+                  "nameBn": "বেড়পাড়া",
+                  "nameEn": "Berpara",
+                  "ward": "৫নং ওয়ার্ড"
+                },
+                {
+                  "code": "033",
+                  "bbsNewCode": "033",
+                  "geoCode": "40578733066033",
+                  "nameBn": "চক্রপাড়া",
+                  "nameEn": "Chakrapara",
+                  "ward": "৫নং ওয়ার্ড"
+                },
+                {
+                  "code": "048",
+                  "bbsNewCode": "048",
+                  "geoCode": "40578733066048",
+                  "nameBn": "দিঘিরপাড়া এক্সটেনশন",
+                  "nameEn": "Dighirpara Extension",
+                  "ward": "৫নং ওয়ার্ড"
+                },
+                {
+                  "code": "079",
+                  "bbsNewCode": "079",
+                  "geoCode": "40578733066079",
+                  "nameBn": "গার্লস কলেজপাড়া",
+                  "nameEn": "Girls Collegepara",
+                  "ward": "৫নং ওয়ার্ড"
+                },
+                {
+                  "code": "122",
+                  "bbsNewCode": "122",
+                  "geoCode": "40578733066122",
+                  "nameBn": "কেশবপাড়া",
+                  "nameEn": "Keshabpara",
+                  "ward": "৫নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "৫নং ওয়ার্ড"
+            },
+            {
+              "code": "066",
+              "bbsNewCode": "489",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "021",
+                  "bbsNewCode": "021",
+                  "geoCode": "40578733066021",
+                  "nameBn": "বড় বাজার (অংশ)",
+                  "nameEn": "Bara Bazar (Part)",
+                  "ward": "৬নং ওয়ার্ড"
+                },
+                {
+                  "code": "080",
+                  "bbsNewCode": "080",
+                  "geoCode": "40578733066080",
+                  "nameBn": "গার্লস কলেজপাড়া",
+                  "nameEn": "Girls Collegepara",
+                  "ward": "৬নং ওয়ার্ড"
+                },
+                {
+                  "code": "123",
+                  "bbsNewCode": "123",
+                  "geoCode": "40578733066123",
+                  "nameBn": "কেশবপাড়া",
+                  "nameEn": "Keshabpara",
+                  "ward": "৬নং ওয়ার্ড"
+                },
+                {
+                  "code": "144",
+                  "bbsNewCode": "144",
+                  "geoCode": "40578733066144",
+                  "nameBn": "মণ্ডলপাড়া",
+                  "nameEn": "Mandalpara",
+                  "ward": "৬নং ওয়ার্ড"
+                },
+                {
+                  "code": "229",
+                  "bbsNewCode": "229",
+                  "geoCode": "40578733066229",
+                  "nameBn": "উত্তর ফৌজদারিপাড়া (টাউন হল)",
+                  "nameEn": "Uttar Fouzdaripara (Town Hall)",
+                  "ward": "৬নং ওয়ার্ড"
+                },
+                {
+                  "code": "230",
+                  "bbsNewCode": "230",
+                  "geoCode": "40578733066230",
+                  "nameBn": "উত্তর গড়পাড়া",
+                  "nameEn": "Uttar Garpara",
+                  "ward": "৬নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "৬নং ওয়ার্ড"
+            },
+            {
+              "code": "066",
+              "bbsNewCode": "490",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "030",
+                  "bbsNewCode": "030",
+                  "geoCode": "40578733066030",
+                  "nameBn": "সিভিল সার্জনপাড়া",
+                  "nameEn": "Civil Surgeonpara",
+                  "ward": "৭নং ওয়ার্ড"
+                },
+                {
+                  "code": "041",
+                  "bbsNewCode": "041",
+                  "geoCode": "40578733066041",
+                  "nameBn": "দক্ষিণ ফৌজদারিপাড়া",
+                  "nameEn": "Dakkhin Fouzdaripara",
+                  "ward": "৭নং ওয়ার্ড"
+                },
+                {
+                  "code": "042",
+                  "bbsNewCode": "042",
+                  "geoCode": "40578733066042",
+                  "nameBn": "দক্ষিণ মহিলা কলেজপাড়া",
+                  "nameEn": "Dakkhin Mahila Collegepara",
+                  "ward": "৭নং ওয়ার্ড"
+                },
+                {
+                  "code": "083",
+                  "bbsNewCode": "083",
+                  "geoCode": "40578733066083",
+                  "nameBn": "হোটেল বাজারপাড়া (অংশ)",
+                  "nameEn": "Hotel Bazarpara (Part)",
+                  "ward": "৭নং ওয়ার্ড"
+                },
+                {
+                  "code": "114",
+                  "bbsNewCode": "114",
+                  "geoCode": "40578733066114",
+                  "nameBn": "কাঁসারীপাড়া",
+                  "nameEn": "Kansaripara",
+                  "ward": "৭নং ওয়ার্ড"
+                },
+                {
+                  "code": "135",
+                  "bbsNewCode": "135",
+                  "geoCode": "40578733066135",
+                  "nameBn": "মল্লিকপাড়া উত্তর নজরুল সড়ক",
+                  "nameEn": "Mallikpara Uttar",
+                  "ward": "৭নং ওয়ার্ড"
+                },
+                {
+                  "code": "166",
+                  "bbsNewCode": "166",
+                  "geoCode": "40578733066166",
+                  "nameBn": "প্রান্তিক সিনেমা হলপাড়া",
+                  "nameEn": "Nazrul Sarak Prantik Cinema Hallpara",
+                  "ward": "৭নং ওয়ার্ড"
+                },
+                {
+                  "code": "217",
+                  "bbsNewCode": "217",
+                  "geoCode": "40578733066217",
+                  "nameBn": "উত্তর শহীদ আরজু সড়ক",
+                  "nameEn": "Uttar Shahid Arzu Sarak",
+                  "ward": "৭নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "৭নং ওয়ার্ড"
+            },
+            {
+              "code": "404",
+              "bbsNewCode": "266",
+              "geoCode": "40578733404",
+              "nameBn": "গোপালপুর (অংশ)",
+              "nameEn": "Gopalpur (Part)",
+              "villages": [
+                {
+                  "code": "040",
+                  "bbsNewCode": "040",
+                  "geoCode": "40578733404040",
+                  "nameBn": "দিঘিরপাড়া (পুলিশ লাইন)",
+                  "nameEn": "Dighirpara (Police Line)",
+                  "ward": "৭নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "63",
+              "ward": "৭নং ওয়ার্ড"
+            },
+            {
+              "code": "066",
+              "bbsNewCode": "491",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "020",
+                  "bbsNewCode": "020",
+                  "geoCode": "40578733066020",
+                  "nameBn": "বাস স্ট্যান্ডপাড়া",
+                  "nameEn": "Bus Standpara",
+                  "ward": "৮নং ওয়ার্ড"
+                },
+                {
+                  "code": "041",
+                  "bbsNewCode": "041",
+                  "geoCode": "40578733066041",
+                  "nameBn": "দক্ষিণ শহীদ আরজু সড়ক",
+                  "nameEn": "Dakkhin Shahid Arzu Sarak",
+                  "ward": "৮নং ওয়ার্ড"
+                },
+                {
+                  "code": "074",
+                  "bbsNewCode": "074",
+                  "geoCode": "40578733066074",
+                  "nameBn": "গভ. কলেজপাড়া",
+                  "nameEn": "Govt. Collegepara",
+                  "ward": "৮নং ওয়ার্ড"
+                },
+                {
+                  "code": "085",
+                  "bbsNewCode": "085",
+                  "geoCode": "40578733066085",
+                  "nameBn": "হোটেল বাজার মসজিদপাড়া",
+                  "nameEn": "Hotel Bazar Masjidpara",
+                  "ward": "৮নং ওয়ার্ড"
+                },
+                {
+                  "code": "086",
+                  "bbsNewCode": "086",
+                  "geoCode": "40578733066086",
+                  "nameBn": "হোটেল বাজারপাড়া (অংশ)",
+                  "nameEn": "Hotel Bazarpara (Part)",
+                  "ward": "৮নং ওয়ার্ড"
+                },
+                {
+                  "code": "167",
+                  "bbsNewCode": "167",
+                  "geoCode": "40578733066167",
+                  "nameBn": "পশু হাসপাতালপাড়া",
+                  "nameEn": "Pashu Haspatalpara",
+                  "ward": "৮নং ওয়ার্ড"
+                },
+                {
+                  "code": "169",
+                  "bbsNewCode": "169",
+                  "geoCode": "40578733066169",
+                  "nameBn": "পাবলিক লাইব্রেরিপাড়া পৌর ভুমি অফিস",
+                  "nameEn": "Public Librarypara /Poura Bhumi Office /",
+                  "ward": "৮নং ওয়ার্ড"
+                },
+                {
+                  "code": "220",
+                  "bbsNewCode": "220",
+                  "geoCode": "40578733066220",
+                  "nameBn": "উত্তর স্টেডিয়ামপাড়া",
+                  "nameEn": "Uttar Stadiumpara",
+                  "ward": "৮নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "৮নং ওয়ার্ড"
+            },
+            {
+              "code": "066",
+              "bbsNewCode": "491",
+              "geoCode": "40578733066",
+              "nameBn": "মেহেরপুর (অংশ)",
+              "nameEn": "Meherpur (Part)",
+              "villages": [
+                {
+                  "code": "042",
+                  "bbsNewCode": "042",
+                  "geoCode": "40578733066042",
+                  "nameBn": "দক্ষিণ স্টেডিয়ামপাড়া (অংশ)",
+                  "nameEn": "Dakkhin Stadiumpara (Part)",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "073",
+                  "bbsNewCode": "073",
+                  "geoCode": "40578733066073",
+                  "nameBn": "গোরস্থানপাড়া (অংশ)",
+                  "nameEn": "Gorasthanpara (Part)",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "168",
+                  "bbsNewCode": "168",
+                  "geoCode": "40578733066168",
+                  "nameBn": "পোস্ট অফিসপাড়া",
+                  "nameEn": "Post Officepara",
+                  "ward": "৯নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "66",
+              "ward": "৯নং ওয়ার্ড"
+            },
+            {
+              "code": "101",
+              "bbsNewCode": "075",
+              "geoCode": "40578733101",
+              "nameBn": "বামনপাড়া (অংশ)",
+              "nameEn": "Bamanpara (Part)",
+              "villages": [
+                {
+                  "code": "030",
+                  "bbsNewCode": "030",
+                  "geoCode": "40578733101030",
+                  "nameBn": "সার্কিট হাউজপাড়া",
+                  "nameEn": "Circuit Housepara",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "031",
+                  "bbsNewCode": "031",
+                  "geoCode": "40578733101031",
+                  "nameBn": "কোর্টপাড়া (অংশ)",
+                  "nameEn": "Courtpara (Part)",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "042",
+                  "bbsNewCode": "042",
+                  "geoCode": "40578733101042",
+                  "nameBn": "দক্ষিণ স্টেডিয়ামপাড়া (অংশ)",
+                  "nameEn": "Dakkhin Stadiumpara (Part)",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "073",
+                  "bbsNewCode": "073",
+                  "geoCode": "40578733101073",
+                  "nameBn": "গোরস্থানপাড়া (আংশ)",
+                  "nameEn": "Gorasthanpara (Part)",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "164",
+                  "bbsNewCode": "164",
+                  "geoCode": "40578733101164",
+                  "nameBn": "পুরাতন মাঠপাড়া",
+                  "nameEn": "Puratan Mathpara",
+                  "ward": "৯নং ওয়ার্ড"
+                },
+                {
+                  "code": "195",
+                  "bbsNewCode": "195",
+                  "geoCode": "40578733101195",
+                  "nameBn": "শিশুতলাপাড়া",
+                  "nameEn": "Shishutalapara",
+                  "ward": "৯নং ওয়ার্ড"
+                }
+              ],
+              "jlNo": "67",
+              "ward": "৯নং ওয়ার্ড"
+            }
+          ]
+        },
+        {
+          "code": "14",
+          "bbsNewCode": "109",
+          "geoCode": "40578714",
+          "type": "union",
+          "nameBn": "আমদহ",
+          "nameEn": "Amdah",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "020",
+              "bbsNewCode": "036",
+              "geoCode": "40578714020",
+              "nameBn": "আমদহ",
+              "nameEn": "Amdah",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057871402001",
+                  "nameBn": "আমদহ",
+                  "nameEn": "Amdah"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "021",
+                  "geoCode": "4057871402003",
+                  "nameBn": "বামনপাড়া",
+                  "nameEn": "Bamanpara"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "032",
+                  "geoCode": "4057871402002",
+                  "nameBn": "চক শ্যামনগর",
+                  "nameEn": "Chak Shyamnagar"
+                }
+              ],
+              "jlNo": "68"
+            },
+            {
+              "code": "051",
+              "bbsNewCode": "038",
+              "geoCode": "40578714051",
+              "nameBn": "আশরাফপুর",
+              "nameEn": "Ashrafpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057871405101",
+                  "nameBn": "আশরাফপুর",
+                  "nameEn": "Ashrafpur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "031",
+                  "geoCode": "4057871405102",
+                  "nameBn": "চালতলাপাড়া",
+                  "nameEn": "Chaltalapara"
+                }
+              ],
+              "jlNo": "69"
+            },
+            {
+              "code": "103",
+              "bbsNewCode": "076",
+              "geoCode": "40578714103",
+              "nameBn": "বামনপাড়াচক",
+              "nameEn": "Bamanparachak",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057871410301",
+                  "nameBn": "বামনপাড়াচক",
+                  "nameEn": "Bamanparachak"
+                }
+              ],
+              "jlNo": "45"
+            },
+            {
+              "code": "114",
+              "bbsNewCode": "074",
+              "geoCode": "40578714114",
+              "nameBn": "বামনপাড়া",
+              "nameEn": "Bamanpara",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057871411401",
+                  "nameBn": "বামনপাড়া",
+                  "nameEn": "Bamanpara"
+                },
+                {
+                  "code": "06",
+                  "bbsNewCode": "021",
+                  "geoCode": "4057871411406",
+                  "nameBn": "বামনপাড়াচক",
+                  "nameEn": "Bamanparachalk"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "022",
+                  "geoCode": "4057871411402",
+                  "nameBn": "বন্দর",
+                  "nameEn": "Bandar"
+                },
+                {
+                  "code": "05",
+                  "bbsNewCode": "043",
+                  "geoCode": "4057871411405",
+                  "nameBn": "দফরপুর",
+                  "nameEn": "Dafarpur (Part)"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "114",
+                  "geoCode": "4057871411403",
+                  "nameBn": "খন্দকারপাড়া",
+                  "nameEn": "Khandakarpara"
+                },
+                {
+                  "code": "04",
+                  "bbsNewCode": "185",
+                  "geoCode": "4057871411404",
+                  "nameBn": "রায়পুর",
+                  "nameEn": "Raypur"
+                }
+              ],
+              "jlNo": "67"
+            },
+            {
+              "code": "176",
+              "bbsNewCode": "082",
+              "geoCode": "40578714176",
+              "nameBn": "ভবানন্দপুর",
+              "nameEn": "Bhabanandapur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057871417601",
+                  "nameBn": "ভবানন্দপুর",
+                  "nameEn": "Bhabanandapur"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "091",
+                  "geoCode": "4057871417603",
+                  "nameBn": "ইসলামপুর",
+                  "nameEn": "Islampur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "192",
+                  "geoCode": "4057871417602",
+                  "nameBn": "সাহেবপুর",
+                  "nameEn": "Sahebpur"
+                },
+                {
+                  "code": "04",
+                  "bbsNewCode": "203",
+                  "geoCode": "4057871417604",
+                  "nameBn": "টেংরামারি",
+                  "nameEn": "Tengramari"
+                }
+              ],
+              "jlNo": "70"
+            }
+          ]
+        },
+        {
+          "code": "19",
+          "bbsNewCode": "118",
+          "geoCode": "40578719",
+          "type": "union",
+          "nameBn": "আমঝুপি",
+          "nameEn": "Amjhupi",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "010",
+              "bbsNewCode": "035",
+              "geoCode": "40578719010",
+              "nameBn": "আলমপুর",
+              "nameEn": "Alampur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057871901001",
+                  "nameBn": "আলমপুর",
+                  "nameEn": "Alampur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "041",
+                  "geoCode": "4057871901002",
+                  "nameBn": "ধূশারপাড়া",
+                  "nameEn": "Dhusharpara"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "142",
+                  "geoCode": "4057871901003",
+                  "nameBn": "নতুন মদনাডাঙ্গা",
+                  "nameEn": "Natun Madnadanga"
+                }
+              ],
+              "jlNo": "61"
+            },
+            {
+              "code": "031",
+              "bbsNewCode": "037",
+              "geoCode": "40578719031",
+              "nameBn": "আমঝুপি",
+              "nameEn": "Amjhupi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057871903101",
+                  "nameBn": "আমঝুপি",
+                  "nameEn": "Amjhupi"
+                }
+              ],
+              "jlNo": "79"
+            },
+            {
+              "code": "165",
+              "bbsNewCode": "081",
+              "geoCode": "40578719165",
+              "nameBn": "বসন্তপুর",
+              "nameEn": "Basantapur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057871916501",
+                  "nameBn": "বসন্তপুর",
+                  "nameEn": "Basantapur"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "071",
+                  "geoCode": "4057871916503",
+                  "nameBn": "গোপালপুর",
+                  "nameEn": "Gopalpur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "162",
+                  "geoCode": "4057871916502",
+                  "nameBn": "পুরাতন মদনাডাঙ্গা",
+                  "nameEn": "Puratan Madnadanga"
+                }
+              ],
+              "jlNo": "65"
+            },
+            {
+              "code": "217",
+              "bbsNewCode": "083",
+              "geoCode": "40578719217",
+              "nameBn": "বিলকোলা",
+              "nameEn": "Bilkola",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057871921701",
+                  "nameBn": "বিলকোলা",
+                  "nameEn": "Bilkola"
+                }
+              ],
+              "jlNo": "75"
+            },
+            {
+              "code": "279",
+              "bbsNewCode": "123",
+              "geoCode": "40578719279",
+              "nameBn": "চাঁদবিল",
+              "nameEn": "Chandbil",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057871927901",
+                  "nameBn": "চাঁদবিল",
+                  "nameEn": "Chandbil"
+                }
+              ],
+              "jlNo": "77"
+            },
+            {
+              "code": "342",
+              "bbsNewCode": "161",
+              "geoCode": "40578719342",
+              "nameBn": "ধনতলা",
+              "nameEn": "Dhantala",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057871934202",
+                  "nameBn": "বেলতলাপাড়া",
+                  "nameEn": "Beltalapara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057871934201",
+                  "nameBn": "কাজীপুরপাড়া",
+                  "nameEn": "Kazipurpara"
+                }
+              ],
+              "jlNo": "60"
+            },
+            {
+              "code": "377",
+              "bbsNewCode": "339",
+              "geoCode": "40578719377",
+              "nameBn": "ইসলামনগর",
+              "nameEn": "Islamnagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "090",
+                  "geoCode": "4057871937701",
+                  "nameBn": "ইসলামনগর",
+                  "nameEn": "Islamnagar"
+                }
+              ],
+              "jlNo": "0"
+            },
+            {
+              "code": "404",
+              "bbsNewCode": "265",
+              "geoCode": "40578719404",
+              "nameBn": "গোপালপুর (অংশ)",
+              "nameEn": "Gopalpur (Part)",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057871940401",
+                  "nameBn": "গোপালপুর",
+                  "nameEn": "Gopalpur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "141",
+                  "geoCode": "4057871940402",
+                  "nameBn": "নতুন মদনাডাঙ্গা",
+                  "nameEn": "Natun Madnadanga"
+                }
+              ],
+              "jlNo": "63"
+            },
+            {
+              "code": "445",
+              "bbsNewCode": "303",
+              "geoCode": "40578719445",
+              "nameBn": "হিজলী",
+              "nameEn": "Hijli",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "080",
+                  "geoCode": "4057871944501",
+                  "nameBn": "হিজলী",
+                  "nameEn": "Hijli"
+                }
+              ],
+              "jlNo": "80"
+            },
+            {
+              "code": "497",
+              "bbsNewCode": "375",
+              "geoCode": "40578719497",
+              "nameBn": "ঝাউবাড়িয়া",
+              "nameEn": "Jhaubaria",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057871949702",
+                  "nameBn": "দিঘিরপাড়া",
+                  "nameEn": "Dighirpara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "101",
+                  "geoCode": "4057871949701",
+                  "nameBn": "ঝাউবাড়িয়া",
+                  "nameEn": "Jhaubaria"
+                }
+              ],
+              "jlNo": "59"
+            },
+            {
+              "code": "570",
+              "bbsNewCode": "416",
+              "geoCode": "40578719570",
+              "nameBn": "খোকসা",
+              "nameEn": "Khoksa",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057871957002",
+                  "nameBn": "কদমতলাপাড়া",
+                  "nameEn": "Kadamtalapara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057871957001",
+                  "nameBn": "খোকসা",
+                  "nameEn": "Khoksa"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "142",
+                  "geoCode": "4057871957003",
+                  "nameBn": "নতুন মদনাডাঙ্গা",
+                  "nameEn": "Natun Madnadanga"
+                }
+              ],
+              "jlNo": "64"
+            },
+            {
+              "code": "590",
+              "bbsNewCode": "417",
+              "geoCode": "40578719590",
+              "nameBn": "কোলা",
+              "nameEn": "Kola",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057871959002",
+                  "nameBn": "দফরপুর",
+                  "nameEn": "Dafarpur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057871959001",
+                  "nameBn": "কোলা",
+                  "nameEn": "Kola"
+                }
+              ],
+              "jlNo": "76"
+            },
+            {
+              "code": "663",
+              "bbsNewCode": "494",
+              "geoCode": "40578719663",
+              "nameBn": "ময়ামারী",
+              "nameEn": "Moyamari",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057871966301",
+                  "nameBn": "ময়ামারী",
+                  "nameEn": "Moyamari"
+                }
+              ],
+              "jlNo": "78"
+            },
+            {
+              "code": "766",
+              "bbsNewCode": "670",
+              "geoCode": "40578719766",
+              "nameBn": "রঘুনাথপুর",
+              "nameEn": "Raghunathpur",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "010",
+                  "geoCode": "4057871976602",
+                  "nameBn": "আশ্রয়ণ প্রজেক্ট",
+                  "nameEn": "Ashrayan Project"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "181",
+                  "geoCode": "4057871976601",
+                  "nameBn": "রঘুনাথপুর",
+                  "nameEn": "Raghunathpur"
+                }
+              ],
+              "jlNo": "82"
+            },
+            {
+              "code": "808",
+              "bbsNewCode": "673",
+              "geoCode": "40578719808",
+              "nameBn": "রামনগর",
+              "nameEn": "Ramnagar",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "140",
+                  "geoCode": "4057871980802",
+                  "nameBn": "নতুন মদনাডাঙ্গা",
+                  "nameEn": "Natun Madnadanga"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "181",
+                  "geoCode": "4057871980801",
+                  "nameBn": "রামনগর",
+                  "nameEn": "Ramnagar"
+                }
+              ],
+              "jlNo": "62"
+            },
+            {
+              "code": "932",
+              "bbsNewCode": "712",
+              "geoCode": "40578719932",
+              "nameBn": "শ্যামপুর",
+              "nameEn": "Shyampur",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057871993202",
+                  "nameBn": "বেলতলাপাড়া",
+                  "nameEn": "Beltalapara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057871993201",
+                  "nameBn": "শ্যামপুর",
+                  "nameEn": "Shyampur"
+                }
+              ],
+              "jlNo": "57"
+            }
+          ]
+        },
+        {
+          "code": "38",
+          "bbsNewCode": "144",
+          "geoCode": "40578738",
+          "type": "union",
+          "nameBn": "বুড়িপোতা",
+          "nameEn": "Buripota",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "134",
+              "bbsNewCode": "078",
+              "geoCode": "40578738134",
+              "nameBn": "বারাকপুর",
+              "nameEn": "Barakpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057873813401",
+                  "nameBn": "বারাকপুর",
+                  "nameEn": "Barakpur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "181",
+                  "geoCode": "4057873813402",
+                  "nameBn": "রাজাপুর",
+                  "nameEn": "Rajapur"
+                }
+              ],
+              "jlNo": "48"
+            },
+            {
+              "code": "145",
+              "bbsNewCode": "079",
+              "geoCode": "40578738145",
+              "nameBn": "বাড়িবাকা",
+              "nameEn": "Baribaka",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057873814501",
+                  "nameBn": "বাড়িবাকা",
+                  "nameEn": "Baribaka"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057873814502",
+                  "nameBn": "শালিকা",
+                  "nameEn": "Shalika"
+                }
+              ],
+              "jlNo": "18"
+            },
+            {
+              "code": "238",
+              "bbsNewCode": "084",
+              "geoCode": "40578738238",
+              "nameBn": "বুড়িপোতা",
+              "nameEn": "Buripota",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057873823802",
+                  "nameBn": "বাজিতপুর",
+                  "nameEn": "Bajitpur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "021",
+                  "geoCode": "4057873823801",
+                  "nameBn": "বুড়িপোতা",
+                  "nameEn": "Buripota"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "142",
+                  "geoCode": "4057873823803",
+                  "nameBn": "নবীননগর",
+                  "nameEn": "Nabinnagar"
+                }
+              ],
+              "jlNo": "17"
+            },
+            {
+              "code": "310",
+              "bbsNewCode": "160",
+              "geoCode": "40578738310",
+              "nameBn": "দক্ষিণ শালিকা",
+              "nameEn": "Dakkhin Shalika",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "040",
+                  "geoCode": "4057873831001",
+                  "nameBn": "দক্ষিণ শালিকা",
+                  "nameEn": "Dakkhin Shalika"
+                }
+              ],
+              "jlNo": "19"
+            },
+            {
+              "code": "362",
+              "bbsNewCode": "230",
+              "geoCode": "40578738362",
+              "nameBn": "ফতেপুর",
+              "nameEn": "Fatepur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "060",
+                  "geoCode": "4057873836201",
+                  "nameBn": "ফতেপুর",
+                  "nameEn": "Fatepur"
+                }
+              ],
+              "jlNo": "12"
+            },
+            {
+              "code": "383",
+              "bbsNewCode": "267",
+              "geoCode": "40578738383",
+              "nameBn": "গোভিপুর",
+              "nameEn": "Govipur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "070",
+                  "geoCode": "4057873838301",
+                  "nameBn": "গোভিপুর",
+                  "nameEn": "Govipur"
+                }
+              ],
+              "jlNo": "16"
+            },
+            {
+              "code": "435",
+              "bbsNewCode": "302",
+              "geoCode": "40578738435",
+              "nameBn": "হরিরামপুর",
+              "nameEn": "Harirampur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "080",
+                  "geoCode": "4057873843501",
+                  "nameBn": "হরিরামপুর",
+                  "nameEn": "Harirampur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "101",
+                  "geoCode": "4057873843502",
+                  "nameBn": "ঝাজা",
+                  "nameEn": "Jhaja"
+                }
+              ],
+              "jlNo": "15"
+            },
+            {
+              "code": "456",
+              "bbsNewCode": "338",
+              "geoCode": "40578738456",
+              "nameBn": "ইছাখালী",
+              "nameEn": "Ichhakhali",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "090",
+                  "geoCode": "4057873845601",
+                  "nameBn": "ইছাখালী",
+                  "nameEn": "Ichhakhali"
+                }
+              ],
+              "jlNo": "14"
+            },
+            {
+              "code": "466",
+              "bbsNewCode": "374",
+              "geoCode": "40578738466",
+              "nameBn": "যাদবপুর",
+              "nameEn": "Jadabpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057873846601",
+                  "nameBn": "যাদবপুর",
+                  "nameEn": "Jadabpur"
+                }
+              ],
+              "jlNo": "49"
+            },
+            {
+              "code": "538",
+              "bbsNewCode": "414",
+              "geoCode": "40578738538",
+              "nameBn": "কামদেবপুর",
+              "nameEn": "Kamdebpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057873853801",
+                  "nameBn": "কামদেবপুর",
+                  "nameEn": "Kamdebpur"
+                }
+              ],
+              "jlNo": "13"
+            },
+            {
+              "code": "756",
+              "bbsNewCode": "669",
+              "geoCode": "40578738756",
+              "nameBn": "রাধাকান্তপুর",
+              "nameEn": "Radhakantapur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "180",
+                  "geoCode": "4057873875601",
+                  "nameBn": "রাধাকান্তপুর",
+                  "nameEn": "Radhakantapur"
+                }
+              ],
+              "jlNo": "46"
+            },
+            {
+              "code": "777",
+              "bbsNewCode": "671",
+              "geoCode": "40578738777",
+              "nameBn": "রাজাপুর",
+              "nameEn": "Rajapur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "180",
+                  "geoCode": "4057873877701",
+                  "nameBn": "রাজাপুর",
+                  "nameEn": "Rajapur"
+                }
+              ],
+              "jlNo": "47"
+            }
+          ]
+        },
+        {
+          "code": "57",
+          "bbsNewCode": "442",
+          "geoCode": "40578757",
+          "type": "union",
+          "nameBn": "কুতুবপুর",
+          "nameEn": "Kutubpur",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "259",
+              "bbsNewCode": "119",
+              "geoCode": "40578757259",
+              "nameBn": "চক কুতুবপুর",
+              "nameEn": "Chak Kutubpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "080",
+                  "geoCode": "4057875725901",
+                  "nameBn": "হিতিমপাড়া",
+                  "nameEn": "Hitimpara"
+                }
+              ],
+              "jlNo": "8"
+            },
+            {
+              "code": "269",
+              "bbsNewCode": "121",
+              "geoCode": "40578757269",
+              "nameBn": "চক শুভরাজপুর",
+              "nameEn": "Chak Shubharajpur",
+              "villages": [],
+              "jlNo": "4"
+            },
+            {
+              "code": "290",
+              "bbsNewCode": "124",
+              "geoCode": "40578757290",
+              "nameBn": "চাঁদপুর",
+              "nameEn": "Chandpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057875729001",
+                  "nameBn": "চাঁদপুর",
+                  "nameEn": "Chandpur"
+                }
+              ],
+              "jlNo": "7"
+            },
+            {
+              "code": "528",
+              "bbsNewCode": "413",
+              "geoCode": "40578757528",
+              "nameBn": "কালি গাংনী",
+              "nameEn": "Kali Gangni",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057875752801",
+                  "nameBn": "কালি গাংনী",
+                  "nameEn": "Kali Gangni"
+                }
+              ],
+              "jlNo": "55"
+            },
+            {
+              "code": "601",
+              "bbsNewCode": "418",
+              "geoCode": "40578757601",
+              "nameBn": "কুলবাড়িয়া",
+              "nameEn": "Kulbaria",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057875760102",
+                  "nameBn": "বৈকণ্ঠপুর",
+                  "nameEn": "Baikanthapur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "111",
+                  "geoCode": "4057875760101",
+                  "nameBn": "কুলবাড়িয়া",
+                  "nameEn": "Kulbaria"
+                }
+              ],
+              "jlNo": "54"
+            },
+            {
+              "code": "611",
+              "bbsNewCode": "419",
+              "geoCode": "40578757611",
+              "nameBn": "কুতুবপুর",
+              "nameEn": "Kutubpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057875761101",
+                  "nameBn": "কুতুবপুর",
+                  "nameEn": "Kutubpur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "181",
+                  "geoCode": "4057875761102",
+                  "nameBn": "রাধিকানগর",
+                  "nameEn": "Radhikanagar"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "182",
+                  "geoCode": "4057875761103",
+                  "nameBn": "রামদাসপুর",
+                  "nameEn": "Ramdaspur"
+                }
+              ],
+              "jlNo": "6"
+            },
+            {
+              "code": "652",
+              "bbsNewCode": "120",
+              "geoCode": "40578757652",
+              "nameBn": "চক মনোহরপুর",
+              "nameEn": "Chak Manohapur",
+              "villages": [],
+              "jlNo": "10"
+            },
+            {
+              "code": "694",
+              "bbsNewCode": "488",
+              "geoCode": "40578757694",
+              "nameBn": "মনোহরপুর",
+              "nameEn": "Manoharpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "130",
+                  "geoCode": "4057875769401",
+                  "nameBn": "মনোহরপুর",
+                  "nameEn": "Manoharpur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "141",
+                  "geoCode": "4057875769402",
+                  "nameBn": "নিশ্চিন্তপুর",
+                  "nameEn": "Nishchintapur"
+                }
+              ],
+              "jlNo": "53"
+            },
+            {
+              "code": "839",
+              "bbsNewCode": "674",
+              "geoCode": "40578757839",
+              "nameBn": "রুদ্রনগর",
+              "nameEn": "Rudranagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "180",
+                  "geoCode": "4057875783901",
+                  "nameBn": "রুদ্রনগর",
+                  "nameEn": "Rudranagar"
+                }
+              ],
+              "jlNo": "2"
+            },
+            {
+              "code": "849",
+              "bbsNewCode": "710",
+              "geoCode": "40578757849",
+              "nameBn": "শৌলমারী",
+              "nameEn": "Shoulmari",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057875784901",
+                  "nameBn": "শৌলমারী",
+                  "nameEn": "Shoulmari"
+                }
+              ],
+              "jlNo": "1"
+            },
+            {
+              "code": "860",
+              "bbsNewCode": "709",
+              "geoCode": "40578757860",
+              "nameBn": "শিবপুর",
+              "nameEn": "Shibpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057875786001",
+                  "nameBn": "শিবপুর",
+                  "nameEn": "Shibpur"
+                }
+              ],
+              "jlNo": "9"
+            },
+            {
+              "code": "912",
+              "bbsNewCode": "711",
+              "geoCode": "40578757912",
+              "nameBn": "শুভরাজপুর",
+              "nameEn": "Shubharajpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057875791201",
+                  "nameBn": "শুভরাজপুর",
+                  "nameEn": "Shubharajpur"
+                }
+              ],
+              "jlNo": "5"
+            },
+            {
+              "code": "922",
+              "bbsNewCode": "715",
+              "geoCode": "40578757922",
+              "nameBn": "সুবিদপুর",
+              "nameEn": "Subidpur",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057875792202",
+                  "nameBn": "বাবুরপাড়া",
+                  "nameEn": "Baburpara"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057875792203",
+                  "nameBn": "শিশিরপাড়া",
+                  "nameEn": "Shishirpara"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "192",
+                  "geoCode": "4057875792201",
+                  "nameBn": "সুবিদপুর",
+                  "nameEn": "Subidpur"
+                }
+              ],
+              "jlNo": "58"
+            },
+            {
+              "code": "963",
+              "bbsNewCode": "750",
+              "geoCode": "40578757963",
+              "nameBn": "তেরোঘরিয়া",
+              "nameEn": "Terogharia",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "200",
+                  "geoCode": "4057875796301",
+                  "nameBn": "তেরোঘরিয়া",
+                  "nameEn": "Terogharia"
+                }
+              ],
+              "jlNo": "3"
+            },
+            {
+              "code": "974",
+              "bbsNewCode": "786",
+              "geoCode": "40578757974",
+              "nameBn": "উজলপুর",
+              "nameEn": "Ujalpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "210",
+                  "geoCode": "4057875797401",
+                  "nameBn": "উজলপুর",
+                  "nameEn": "Ujalpur"
+                }
+              ],
+              "jlNo": "52"
+            },
+            {
+              "code": "984",
+              "bbsNewCode": "122",
+              "geoCode": "40578757984",
+              "nameBn": "চক উজলপুর",
+              "nameEn": "Chak Ujalpur",
+              "villages": [],
+              "jlNo": "11"
+            },
+            {
+              "code": "994",
+              "bbsNewCode": "787",
+              "geoCode": "40578757994",
+              "nameBn": "উত্তর শালিকা",
+              "nameEn": "Uttar Shalika",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "210",
+                  "geoCode": "4057875799401",
+                  "nameBn": "উত্তর শালিকা",
+                  "nameEn": "Uttar Shalika"
+                }
+              ],
+              "jlNo": "56"
+            }
+          ]
+        },
+        {
+          "code": "95",
+          "bbsNewCode": "608",
+          "geoCode": "40578795",
+          "type": "union",
+          "nameBn": "পিরোজপুর",
+          "nameEn": "Pirojpur",
+          "wards": [
+            "১নং ওয়ার্ড",
+            "২নং ওয়ার্ড",
+            "৩নং ওয়ার্ড",
+            "৪নং ওয়ার্ড",
+            "৫নং ওয়ার্ড",
+            "৬নং ওয়ার্ড",
+            "৭নং ওয়ার্ড",
+            "৮নং ওয়ার্ড",
+            "৯নং ওয়ার্ড"
+          ],
+          "mouzas": [
+            {
+              "code": "082",
+              "bbsNewCode": "073",
+              "geoCode": "40578795082",
+              "nameBn": "বলিয়ারপুর",
+              "nameEn": "Baliarpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057879508201",
+                  "nameBn": "বলিয়াপুর",
+                  "nameEn": "Baliapur"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "071",
+                  "geoCode": "4057879508202",
+                  "nameBn": "গহরপুর",
+                  "nameEn": "Gaharpur"
+                }
+              ],
+              "jlNo": "88"
+            },
+            {
+              "code": "124",
+              "bbsNewCode": "077",
+              "geoCode": "40578795124",
+              "nameBn": "বারাদি",
+              "nameEn": "Baradi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057879512401",
+                  "nameBn": "বারাদি",
+                  "nameEn": "Baradi"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "131",
+                  "geoCode": "4057879512402",
+                  "nameBn": "মোমিনপুর",
+                  "nameEn": "Mominpur"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "162",
+                  "geoCode": "4057879512403",
+                  "nameBn": "পাটকেলপোতা",
+                  "nameEn": "Patkelpota"
+                }
+              ],
+              "jlNo": "91"
+            },
+            {
+              "code": "155",
+              "bbsNewCode": "080",
+              "geoCode": "40578795155",
+              "nameBn": "বর্শিবাড়িয়া",
+              "nameEn": "Barshibaria",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "020",
+                  "geoCode": "4057879515501",
+                  "nameBn": "বর্শিবাড়িয়া",
+                  "nameEn": "Barshibaria"
+                },
+                {
+                  "code": "02",
+                  "bbsNewCode": "081",
+                  "geoCode": "4057879515502",
+                  "nameBn": "হাসনাবাদ",
+                  "nameEn": "Hasnabad"
+                }
+              ],
+              "jlNo": "93"
+            },
+            {
+              "code": "393",
+              "bbsNewCode": "376",
+              "geoCode": "40578795393",
+              "nameBn": "জুগিন্দা",
+              "nameEn": "Juginda",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "100",
+                  "geoCode": "4057879539301",
+                  "nameBn": "জুগিন্দা",
+                  "nameEn": "Juginda"
+                }
+              ],
+              "jlNo": "92"
+            },
+            {
+              "code": "518",
+              "bbsNewCode": "412",
+              "geoCode": "40578795518",
+              "nameBn": "কলাইডাঙ্গা",
+              "nameEn": "Kalaidanga",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057879551801",
+                  "nameBn": "কলাইডাঙ্গা",
+                  "nameEn": "Kalaidanga"
+                }
+              ],
+              "jlNo": "89"
+            },
+            {
+              "code": "549",
+              "bbsNewCode": "415",
+              "geoCode": "40578795549",
+              "nameBn": "কাঁঠালপোতা",
+              "nameEn": "Kanthalpota",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "110",
+                  "geoCode": "4057879554901",
+                  "nameBn": "কাঁঠালপোতা",
+                  "nameEn": "Kanthalpota"
+                }
+              ],
+              "jlNo": "86"
+            },
+            {
+              "code": "704",
+              "bbsNewCode": "529",
+              "geoCode": "40578795704",
+              "nameBn": "নতুন দরবেশপুর",
+              "nameEn": "Natun Darbeshpur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "140",
+                  "geoCode": "4057879570401",
+                  "nameBn": "নতুন দরবেশপুর",
+                  "nameEn": "Natun Darbeshpur"
+                }
+              ],
+              "jlNo": "96"
+            },
+            {
+              "code": "725",
+              "bbsNewCode": "598",
+              "geoCode": "40578795725",
+              "nameBn": "পাটাপোকা",
+              "nameEn": "Patapoka",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "160",
+                  "geoCode": "4057879572501",
+                  "nameBn": "পাটাপোকা",
+                  "nameEn": "Patapoka"
+                }
+              ],
+              "jlNo": "94"
+            },
+            {
+              "code": "735",
+              "bbsNewCode": "599",
+              "geoCode": "40578795735",
+              "nameBn": "পিরোজপুর",
+              "nameEn": "Pirojpur",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "140",
+                  "geoCode": "4057879573502",
+                  "nameBn": "নূরপুর",
+                  "nameEn": "Noorpur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "161",
+                  "geoCode": "4057879573501",
+                  "nameBn": "পিরোজপুর",
+                  "nameEn": "Pirojpur"
+                }
+              ],
+              "jlNo": "83"
+            },
+            {
+              "code": "746",
+              "bbsNewCode": "600",
+              "geoCode": "40578795746",
+              "nameBn": "পুরাতন দরবেশপুর",
+              "nameEn": "Puratan Darbeshpur",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "030",
+                  "geoCode": "4057879574602",
+                  "nameBn": "চাঁদপুর",
+                  "nameEn": "Chandpur"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "161",
+                  "geoCode": "4057879574601",
+                  "nameBn": "পুরাতন দরবেশপুর",
+                  "nameEn": "Puratan Darbeshpur"
+                }
+              ],
+              "jlNo": "90"
+            },
+            {
+              "code": "787",
+              "bbsNewCode": "672",
+              "geoCode": "40578795787",
+              "nameBn": "রাজনগর",
+              "nameEn": "Rajnagar",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "180",
+                  "geoCode": "4057879578701",
+                  "nameBn": "রাজনগর",
+                  "nameEn": "Rajnagar"
+                }
+              ],
+              "jlNo": "81"
+            },
+            {
+              "code": "880",
+              "bbsNewCode": "713",
+              "geoCode": "40578795880",
+              "nameBn": "সিংহাটি",
+              "nameEn": "Singhati",
+              "villages": [
+                {
+                  "code": "02",
+                  "bbsNewCode": "160",
+                  "geoCode": "4057879588002",
+                  "nameBn": "পূর্বপাড়া",
+                  "nameEn": "Purbapara"
+                },
+                {
+                  "code": "03",
+                  "bbsNewCode": "191",
+                  "geoCode": "4057879588003",
+                  "nameBn": "শিমুলতলা",
+                  "nameEn": "Shimultala"
+                },
+                {
+                  "code": "01",
+                  "bbsNewCode": "192",
+                  "geoCode": "4057879588001",
+                  "nameBn": "সিংহাটি",
+                  "nameEn": "Singhati"
+                }
+              ],
+              "jlNo": "95"
+            },
+            {
+              "code": "901",
+              "bbsNewCode": "714",
+              "geoCode": "40578795901",
+              "nameBn": "সোনাপুর",
+              "nameEn": "Sonapur",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "190",
+                  "geoCode": "4057879590101",
+                  "nameBn": "সোনাপুর",
+                  "nameEn": "Sonapur"
+                }
+              ],
+              "jlNo": "87"
+            },
+            {
+              "code": "943",
+              "bbsNewCode": "751",
+              "geoCode": "40578795943",
+              "nameBn": "টুঙ্গী",
+              "nameEn": "Tungi",
+              "villages": [
+                {
+                  "code": "01",
+                  "bbsNewCode": "200",
+                  "geoCode": "4057879594301",
+                  "nameBn": "টুঙ্গী",
+                  "nameEn": "Tungi"
+                }
+              ],
+              "jlNo": "84"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

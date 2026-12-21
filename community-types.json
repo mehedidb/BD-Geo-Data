@@ -1,0 +1,44 @@
+[
+  {
+    "code": "muslim",
+    "labelBn": "মুসলিম প্রধান গ্রাম",
+    "shortBn": "মুসলিম",
+    "labelEn": "Muslim Majority"
+  },
+  {
+    "code": "hindu",
+    "labelBn": "হিন্দু প্রধান গ্রাম",
+    "shortBn": "হিন্দু",
+    "labelEn": "Hindu Majority"
+  },
+  {
+    "code": "adivasi",
+    "labelBn": "আদিবাসী / ক্ষুদ্র নৃগোষ্ঠী গ্রাম",
+    "shortBn": "আদিবাসী",
+    "labelEn": "Indigenous / Adivasi"
+  },
+  {
+    "code": "hindu_adivasi",
+    "labelBn": "হিন্দু ও আদিবাসী গ্রাম",
+    "shortBn": "হিন্দু-আদিবাসী",
+    "labelEn": "Hindu & Adivasi"
+  },
+  {
+    "code": "christian",
+    "labelBn": "খ্রিস্টান প্রধান গ্রাম",
+    "shortBn": "খ্রিস্টান",
+    "labelEn": "Christian Majority"
+  },
+  {
+    "code": "buddhist",
+    "labelBn": "বৌদ্ধ প্রধান গ্রাম",
+    "shortBn": "বৌদ্ধ",
+    "labelEn": "Buddhist Majority"
+  },
+  {
+    "code": "mixed",
+    "labelBn": "মিশ্র সম্প্রদায় গ্রাম",
+    "shortBn": "মিশ্র",
+    "labelEn": "Mixed Community"
+  }
+]
